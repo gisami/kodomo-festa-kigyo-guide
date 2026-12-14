@@ -129,6 +129,13 @@ img.full{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0}
 summary{font-weight:700;cursor:pointer;line-height:1.5}
 details p{margin:8px 0 2px;font-size:.98rem}
+.hs details{background:#fff;margin:8px 0}
+.hr{border-top:1px solid var(--line);padding:8px 0}
+.hl{font-weight:700;font-size:.92rem;color:var(--blue)}
+.hv{margin-top:3px;display:flex;flex-wrap:wrap;gap:6px}
+.cb{background:var(--orange2);border:1px solid #f6d9b6;border-radius:10px;padding:2px 10px;font-size:.92rem;line-height:1.6}
+.ex{color:var(--sub);font-size:.92rem}
+.hn{font-size:.85rem;color:var(--sub);margin:6px 0 0}
 .totop{position:fixed;right:12px;bottom:14px;z-index:20;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:.95rem}
 footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid var(--line);font-size:.85rem;color:var(--sub)}
 </style>
@@ -162,7 +169,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   <div class="key">「やってもらう」お願いではなく、<br>「子どものために、やりたい！」と言ってくれる<br>仲間を見つけることが目的です。</div>
   <div class="trio">
     <div><span class="e">🤝</span>同じ想いの<br>仲間を探す</div>
-    <div><span class="e">📝</span>企画案は<br>いりません</div>
+    <div><span class="e">📝</span>企画案は<br>今はなくてOK</div>
     <div><span class="e">😊</span>売上より笑顔<br>信じて見守る</div>
   </div>
   <img class="ill-box" src="assets/img/ill-about.jpg" alt="">
@@ -230,9 +237,22 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
 
   <div class="card">
     <h4><span class="tag t-org">訪問で使う</span>② ヒアリングシート</h4>
-    <p style="margin:0 0 6px;font-size:.95rem">企業さまに書いてもらうシート（申込ではなく、想いと提供できることの確認用）。</p>
-    <div class="pages"><a href="assets/docs/hearing-sheet.pdf"><img src="assets/img/hearing-1.jpg" alt="ヒアリングシート 1" loading="lazy"></a><a href="assets/docs/hearing-sheet.pdf"><img src="assets/img/hearing-2.jpg" alt="ヒアリングシート 2" loading="lazy"></a><a href="assets/docs/hearing-sheet.pdf"><img src="assets/img/hearing-3.jpg" alt="ヒアリングシート 3" loading="lazy"></a></div>
-    <a class="btn alt" href="assets/docs/hearing-sheet.pdf">PDFを開く（3ページ）</a>
+    <p style="margin:0 0 6px;font-size:.95rem">企業さまに書いてもらうシート。タップして中身を確認できます。</p>
+    <div class="hs">
+    <div class="card soft"><b>📝 このシートについて</b><ul style="margin:6px 0 0"><li>「お申込み」ではなく、<b>何ができそうか・どんな想いか</b>を事前に教えてもらうシートです</li><li>空欄や「わからない」「未定」でも<b>大丈夫</b>。わかる範囲で</li><li>いただいた内容をもとに、こどもたちとの組み合わせと打合せ日程を調整します</li><li>売上よりも、来場者とこどもたちの<b>笑顔</b>を大切にします</li></ul></div>
+    <div class="flowrow" style="grid-template-columns:repeat(4,1fr)"><div><span class="e">🗣️</span>お声がけ</div><div><span class="e">✍️</span>このシートに記入</div><div><span class="e">🤝</span>選定・マッチング</div><div><span class="e">🏁</span>本番 3/22</div></div>
+    <p class="hint">申込締切は12月25日（金）。返送は早めだと助かります（記入済みシートの写真を公式LINEで送ってもOK）。</p>
+    <details open><summary>📇 1．ご記入いただく方</summary><div class="hr"><div class="hl">企業・団体・お店の名前</div><div class="hv"><span class="ex">（ご記入）</span></div></div><div class="hr"><div class="hl">業種・事業内容</div><div class="hv"><span class="ex">例）パン屋、工務店、歯科医院、農家</span></div></div><div class="hr"><div class="hl">所在地（店舗・事業所）</div><div class="hv"><span class="ex">（ご記入）</span></div></div><div class="hr"><div class="hl">ご担当者名（ふりがな）</div><div class="hv"><span class="ex">（ご記入）</span></div></div><div class="hr"><div class="hl">ご連絡方法</div><div class="hv"><span class="cb">☐ 公式LINE（基本）</span><span class="cb">☐ メール</span><span class="cb">☐ 電話</span></div></div><div class="hr"><div class="hl">連絡しやすい曜日・時間帯</div><div class="hv"><span class="ex">（ご記入）</span></div></div><p class="hn">※ サポートは公式LINEのチャットが基本。次いでオンライン、電話でも対応します。</p></details>
+    <details><summary>💭 2．参加のきっかけ・想い</summary><div class="hr"><div class="hl">参加したい理由</div><div class="hv"><span class="ex">自由記述</span></div></div><div class="hr"><div class="hl">こどもたちに伝えたいこと</div><div class="hv"><span class="ex">例）仕事のやりがい、地域とのつながり、ものづくりの面白さ</span></div></div><div class="hr"><div class="hl">期待すること（任意）</div><div class="hv"><span class="cb">☐ こどもたちの未来への貢献</span><span class="cb">☐ 仕事の魅力を知ってもらう</span><span class="cb">☐ 地域とのつながり</span><span class="cb">☐ 企業イメージの向上</span><span class="cb">☐ 新しいお客さまとの出会い</span><span class="cb">☐ その他</span></div></div></details>
+    <details><summary>🎁 3．提供できること</summary><div class="hr"><div class="hl">ブース・体験の内容</div><div class="hv"><span class="cb">☐ 仕事の紹介・お話</span><span class="cb">☐ 体験・ワークショップ</span><span class="cb">☐ ものづくり</span><span class="cb">☐ 販売</span><span class="cb">☐ ゲーム・クイズ</span><span class="cb">☐ 展示</span><span class="cb">☐ その他</span></div></div><div class="hr"><div class="hl">具体的なアイデア（任意）</div><div class="hv"><span class="ex">大まかなイメージで大丈夫。こどもたちと一緒に考えます</span></div></div><div class="hr"><div class="hl">提供できる物品</div><div class="hv"><span class="cb">☐ 材料・資材</span><span class="cb">☐ 道具・機材</span><span class="cb">☐ 商品・サンプル</span><span class="cb">☐ 景品</span><span class="cb">☐ その他</span></div></div><div class="hr"><div class="hl">人手・技術のサポート</div><div class="hv"><span class="cb">☐ 当日のスタッフ（　名）</span><span class="cb">☐ こどもたちへの技術指導</span><span class="cb">☐ 安全面の見守り</span><span class="cb">☐ 事前の職場見学・仕事紹介の訪問</span><span class="cb">☐ その他</span></div></div><div class="hr"><div class="hl">協賛（任意）</div><div class="hv"><span class="cb">☐ 協賛を検討できる（1／3／5／10万円）</span><span class="cb">☐ 今回はしない</span></div></div><p class="hn">※ 当日のスタッフは主催側からは出せません。</p></details>
+    <details><summary>🧒 4．こどもたちの受入れ</summary><div class="hr"><div class="hl">受入れ可能な人数</div><div class="hv"><span class="ex">ブースに関わるこども 　名くらいまで（目安）</span></div></div><div class="hr"><div class="hl">事前に仕事を紹介する時間（2〜3月）</div><div class="hv"><span class="cb">☐ できる（職場・会場・オンライン）</span><span class="cb">☐ 相談したい</span><span class="cb">☐ 難しい</span></div></div></details>
+    <details><summary>🧰 5．必要な備品・電源・スペース</summary><div class="hr"><div class="hl">ブースの広さ</div><div class="hv"><span class="cb">☐ この広さ（間口3m×奥行2m）で足りる</span><span class="cb">☐ もっと広く必要</span></div></div><div class="hr"><div class="hl">テント</div><div class="hv"><span class="cb">☐ 持込む</span><span class="cb">☐ 用意してほしい</span><span class="cb">☐ 不要</span></div></div><div class="hr"><div class="hl">机・椅子</div><div class="hv"><span class="cb">☐ 持込む</span><span class="cb">☐ 台数を記入</span></div></div><div class="hr"><div class="hl">電源（会場からの供給なし）</div><div class="hv"><span class="cb">☐ 不要</span><span class="cb">☐ 必要（機器・消費電力）</span><span class="cb">☐ ポータブル電源・発電機を持込める</span></div></div><div class="hr"><div class="hl">水・火気</div><div class="hv"><span class="cb">☐ 不要</span><span class="cb">☐ 水を使いたい</span><span class="cb">☐ 火気を使いたい</span></div></div><div class="hr"><div class="hl">食品を扱う</div><div class="hv"><span class="cb">☐ 扱わない</span><span class="cb">☐ 扱う（営業許可・届出：はい／これから）</span></div></div><div class="hr"><div class="hl">その他の要望</div><div class="hv"><span class="ex">自由記述</span></div></div></details>
+    <details><summary>🚚 6．搬入・設営・撤去</summary><div class="hr"><div class="hl">前日 3/21（日）の準備</div><div class="hv"><span class="cb">☐ 前日に搬入・設営できる</span><span class="cb">☐ 当日のみ</span><span class="cb">☐ 相談したい</span></div></div><div class="hr"><div class="hl">当日 3/22（月・祝）</div><div class="hv"><span class="ex">出店者の入場は8:30から。開催は10:00〜16:00。搬入できる時間帯を記入</span></div></div><div class="hr"><div class="hl">撤去</div><div class="hv"><span class="cb">☐ 3/22の当日中</span><span class="cb">☐ 3/23（火）に撤去したい</span><span class="cb">☐ どちらでも対応できる</span></div></div><div class="hr"><div class="hl">車両・搬入方法</div><div class="hv"><span class="ex">車両台数・車種を記入</span></div></div><p class="hn">※ 撤去日の幅は運営で調整中です。会場周辺の駐車は決まり次第ご案内します。</p></details>
+    <details><summary>🗓️ 7．希望の日時</summary><div class="hr"><div class="hl">運営との打合せ（1回目）</div><div class="hv"><span class="ex">このシートの記入・返送が打合せを兼ねます。追加で話したい場合だけ希望日時を記入</span></div></div><div class="hr"><div class="hl">打合せの方法</div><div class="hv"><span class="cb">☐ LINEのチャット（基本）</span><span class="cb">☐ オンライン</span><span class="cb">☐ 電話</span><span class="cb">☐ 対面</span></div></div><div class="hr"><div class="hl">参加できない日・期間</div><div class="hv"><span class="ex">例）決算期、繁忙期、定休日</span></div></div><div class="hr"><div class="hl">こどもたちと企業が集まる日（例・仮）</div><div class="hv"><span class="cb">☐ 2/14（日）</span><span class="cb">☐ 2/28（日）</span><span class="cb">☐ 3/14（日）</span><span class="cb">☐ 合わない（個別に調整）</span></div></div></details>
+    <details><summary>❓ 8．ご質問・ご不安なこと</summary><div class="hr"><div class="hl">自由記述</div><div class="hv"><span class="ex">（ご記入）</span></div></div></details>
+    <div class="card mid"><b>ご確認ください（記載事項）</b><ul style="margin:6px 0 0;font-size:.93rem"><li>当日のブース運営スタッフは、主催側からは用意できません（こどもたちが接客・会計、大人は見守り）</li><li>運営側の対応は、公式LINEのチャットが基本</li><li>すべてのブースは、運営（市PTA・単位PTA）が安全面に配慮し、行事保険に加入して実施</li><li>雨天（約5mmの雨が見込まれる場合）は中止。判断は3月21日23時までにお知らせ</li><li>当日の様子は広報・記録のため撮影します</li><li>個人情報は、イベント運営とご連絡のためだけに使います</li></ul></div>
+    </div>
+    <a class="btn alt" href="assets/docs/hearing-sheet.pdf">印刷用のPDFを開く（3ページ）</a>
   </div>
 
   <div class="card">
@@ -255,7 +275,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
     <div class="item"><div class="ico">🗣️</div><div><b>自分の声で、想いをのせて</b><span class="s">動画に頼らず、ご自身の言葉で話すのがいちばん伝わります。動画はあくまで補助です。</span></div></div>
     <div class="item"><div class="ico">💌</div><div><b>「お願い」ではなく「お誘い」</b><span class="s">やってもらうのではなく、同じ想いの仲間を探す気持ちで。</span></div></div>
     <div class="item"><div class="ico">💡</div><div><b>最初に伝えるのは「想い」</b><span class="s">金額や条件より先に、「子どもたちのために何ができるか」。</span></div></div>
-    <div class="item"><div class="ico">🙌</div><div><b>企画案はいりません</b><span class="s">お願いするのは、仕事の紹介と、受け入れられる人数・日程を教えてもらうこと。</span></div></div>
+    <div class="item"><div class="ico">🙌</div><div><b>企画案は、今はなくてOK</b><span class="s">PTAがバックアップしながら、子どもたちと一緒に考えます。まずは仕事の紹介と、受け入れられる人数・日程を教えてもらうこと。</span></div></div>
     <div class="item"><div class="ico">⏱️</div><div><b>時間は短く（10分ほど）</b><span class="s">相手の都合が最優先。長居はしません。</span></div></div>
     <div class="item"><div class="ico">🌸</div><div><b>断られても大丈夫</b><span class="s">話を聞いてもらえただけで、フェスタを知ってもらえました。感謝を伝え、協賛・景品をそっと案内。</span></div></div>
     <div class="item"><div class="ico">🤫</div><div><b>決まっていないことは「検討中」</b><span class="s">来場者数は見込み（未確定）。正直に伝えましょう。</span></div></div>
@@ -327,7 +347,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   <h3 id="visit">🏢 訪問での伝え方（3ステップ）</h3>
   <div class="tl">
     <div class="tlc"><div class="n">1</div><div><b>企画に込めた「想い」</b><span class="s">「子どもたちが地域の仕事に出会って、将来を考えるきっかけをつくりたい」</span></div></div>
-    <div class="tlc"><div class="n">2</div><div><b>お願いしたいこと</b><span class="s">・仕事の紹介（どんな仕事か／誰の役に立つか／やりがい）<br>・子どもと一緒にブースを考える（企画案は不要）<br>・当日は子どもが主役。大人は「そっと見守る」</span></div></div>
+    <div class="tlc"><div class="n">2</div><div><b>お願いしたいこと</b><span class="s">・仕事の紹介（どんな仕事か／誰の役に立つか／やりがい）<br>・子どもと一緒にブースを考える（企画案は今はなくてOK。PTAがバックアップします）<br>・当日は子どもが主役。大人は「そっと見守る」</span></div></div>
     <div class="tlc"><div class="n">3</div><div><b>共感してもらえたら</b><span class="s">「一緒にやりましょう！」とヒアリングシートを渡す</span></div></div>
   </div>
   <img class="ill-box" src="assets/img/ill-talk.jpg" alt="">
@@ -394,7 +414,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   <div class="sh"><div class="ic">❓</div><h2>よくある質問</h2></div>
   <details><summary>💴 ブースの費用は？</summary><p>1ブース10,000円（場所代3,000円＋協賛金7,000円）。区画は間口3m×奥行2mです。</p></details>
   <details><summary>⛺ テントや机は？</summary><p>テントは主催者がすべて無償で用意します（ウエイトも主催者）。机・椅子はお持ちください。電源の供給はありません（必要ならポータブル電源など）。</p></details>
-  <details><summary>📝 企画を考えてこないとダメ？</summary><p>不要です。仕事を紹介し、子どもと一緒に考えます。受け入れ可能な人数・日程・条件を教えてもらうだけで大丈夫です。</p></details>
+  <details><summary>📝 企画案がまだなくても大丈夫？</summary><p>今はなくても大丈夫です。私たち（PTA）がバックアップしながら、子どもたちと一緒に考えます。まずは、仕事の紹介と、受け入れ可能な人数・日程・条件を教えてください。</p></details>
   <details><summary>🧒 子どもはどう集まる？</summary><p>子どもの募集・組み合わせ・集合解散・保護者連絡は、主催者（PTA）が行います。運営メンバーの子どもの参加費は無料です。</p></details>
   <details><summary>💰 売上はどうなる？</summary><p>ブースの運営費に充ててください（企業さまの収入になります）。売上より笑顔を大切にするイベントです。</p></details>
   <details><summary>☔ 雨の日は？</summary><p>約5mmの雨が見込まれる場合は中止です。判断は3月21日23時までにメール等でお知らせします。中止の場合、出店料は返金できます（振込手数料のみご負担）。5月ごろ、次年度メンバー中心で仕切り直しの開催となる場合がありますが、日程・場所は未定で確約はできません。</p></details>
