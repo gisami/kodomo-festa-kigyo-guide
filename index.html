@@ -6,66 +6,131 @@
 <meta name="robots" content="noindex, nofollow">
 <title>企業訪問ガイド｜かたのこどもフェスタ</title>
 <style>
-:root{--ink:#222;--sub:#555;--bg:#fbf6ef;--card:#fff;--blue:#1e88c8;--orange:#ef7d1a;--green:#2a9d5c;--red:#d9534f;--line:#e6dccf}
+:root{--ink:#26303a;--sub:#5d6670;--bg:#fcf7f3;--card:#fff;--blue:#1e88c8;--blue2:#e6f3fb;--orange:#ef7d1a;--orange2:#fff1e0;--green:#2a9d5c;--green2:#e5f6ec;--red:#d9534f;--red2:#fdeceb;--line:#eadfd3;--yellow:#ffd84d}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:56px}
-body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:17px;-webkit-text-size-adjust:100%}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px}
-header.hero{background:linear-gradient(135deg,#1e88c8,#4aa8dc);color:#fff;padding:28px 0 24px}
-.hero small{opacity:.9;font-weight:700;letter-spacing:.05em}
-.hero h1{margin:6px 0 10px;font-size:1.65rem;line-height:1.35}
-.hero p{margin:0;font-size:1rem}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:17px;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px}
+b{font-weight:700}
+/* ---------- hero ---------- */
+header.hero{background:linear-gradient(160deg,#1e88c8 0%,#4aa8dc 100%);color:#fff;padding:26px 0 0;position:relative;overflow:hidden}
+.hero small{font-weight:700;letter-spacing:.05em;opacity:.95}
+.hero h1{margin:4px 0 8px;font-size:2rem;line-height:1.25}
+.hero p{margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.chip{background:#fff;color:var(--ink);border-radius:99px;padding:4px 12px;font-weight:700;font-size:.9rem}
+.hero .ill{display:block;width:78%;max-width:340px;margin:10px auto 0;border-radius:24px 24px 0 0}
+/* ---------- nav ---------- */
 nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
 nav .wrap{display:flex;gap:8px;padding:8px 16px}
 nav a{flex:none;text-decoration:none;color:var(--blue);font-weight:700;font-size:.9rem;border:1.5px solid var(--blue);border-radius:99px;padding:4px 12px}
-section{padding:28px 0 8px}
-h2{font-size:1.4rem;margin:0 0 12px;padding-left:12px;border-left:6px solid var(--orange);line-height:1.4}
-h3{font-size:1.1rem;margin:20px 0 6px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
-.lead{font-size:1.05rem}
-.key{background:#fff4e5;border:2px solid var(--orange);border-radius:14px;padding:12px 16px;margin:14px 0;font-weight:700}
-.warn{background:#fdecea;border:2px solid var(--red);border-radius:14px;padding:12px 16px;margin:14px 0}
-ul,ol{padding-left:1.3em;margin:6px 0}
-li{margin:4px 0}
-.btn{display:block;text-decoration:none;text-align:center;background:var(--blue);color:#fff;font-weight:700;border-radius:12px;padding:12px;margin:8px 0}
+/* ---------- sections ---------- */
+section{padding:30px 0 10px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.sh .ic{flex:none;width:46px;height:46px;border-radius:14px;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+.sh h2{margin:0;font-size:1.45rem;line-height:1.3}
+.sh.b .ic{background:var(--blue)}.sh.g .ic{background:var(--green)}.sh.r .ic{background:var(--red)}
+h3{font-size:1.12rem;margin:26px 0 8px;display:flex;align-items:center;gap:8px}
+.lead{font-size:1.05rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.card.soft{background:var(--blue2);border-color:#cfe6f5}
+.card.ok{background:var(--green2);border-color:#bfe6cf}
+.card.mid{background:var(--orange2);border-color:#f6d9b6}
+.card h4{margin:0 0 6px;font-size:1.05rem}
+.key{background:var(--orange2);border:2.5px solid var(--orange);border-radius:18px;padding:14px 16px;margin:14px 0;font-weight:700;font-size:1.05rem;text-align:center}
+.warn{background:var(--red2);border:2.5px solid var(--red);border-radius:18px;padding:12px 16px;margin:14px 0;display:flex;gap:10px;align-items:center}
+.warn .big{font-size:2rem}
+ul,ol{padding-left:1.3em;margin:6px 0}li{margin:6px 0}
+.ill-box{display:block;width:100%;max-width:420px;margin:10px auto;border-radius:22px}
+.btn{display:block;text-decoration:none;text-align:center;background:var(--blue);color:#fff;font-weight:700;border-radius:14px;padding:13px;margin:10px 0}
 .btn.alt{background:#fff;color:var(--blue);border:2px solid var(--blue)}
-.btn.org{background:var(--orange)}
 .tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;border-radius:6px;padding:1px 8px;vertical-align:middle;margin-right:4px}
-.t-blue{background:var(--blue)}.t-org{background:var(--orange)}.t-grn{background:var(--green)}.t-red{background:var(--red)}
-/* flowchart */
-.flow{display:flex;flex-direction:column;align-items:stretch;margin:14px 0}
-.node{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2.5px solid var(--blue);border-radius:14px;padding:10px 14px;position:relative}
-.node>b{display:block;font-size:1.05rem}
-.node span{font-size:.9rem;color:var(--sub)}
-.node .n{display:inline-block;background:var(--blue);color:#fff;border-radius:50%;width:1.7em;height:1.7em;text-align:center;line-height:1.7em;font-size:.9rem;margin-right:6px}
-.arrow{text-align:center;color:var(--blue);font-size:1.4rem;line-height:1.2;margin:2px 0}
-.dec{background:#fff4e5;border-color:var(--orange);text-align:center}
-.dec .n{background:var(--orange)}
-.branches{display:grid;grid-template-columns:1fr;gap:10px;margin-top:4px}
-.br{border-radius:14px;padding:10px 14px;border:2.5px solid;background:#fff;text-decoration:none;color:var(--ink);display:block}
-.br .lab{font-weight:700;font-size:.95rem}
-.br.ok{border-color:var(--green)}.br.ok .lab{color:var(--green)}
-.br.mid{border-color:var(--orange)}.br.mid .lab{color:var(--orange)}
-.br.ng{border-color:var(--red)}.br.ng .lab{color:var(--red)}
-.br>b{display:block;font-size:1.05rem}
-.br span{font-size:.9rem;color:var(--sub)}
-@media(min-width:640px){.branches{grid-template-columns:1fr 1fr 1fr}}
+.t-blue{background:var(--blue)}.t-org{background:var(--orange)}.t-red{background:var(--red)}
+/* icon trio */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.trio div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 6px;text-align:center;font-size:.88rem;line-height:1.45;font-weight:700}
+.trio .e{display:block;font-size:2.2rem;line-height:1.2;margin-bottom:4px}
+/* ---------- flow ---------- */
+.steps{position:relative;margin:14px 0 6px}
+.step{display:flex;gap:12px;align-items:stretch;text-decoration:none;color:inherit}
+.step .lft{display:flex;flex-direction:column;align-items:center;flex:none;width:44px}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:1.2rem;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 0 4px var(--bg)}
+.step .ln{flex:1;width:4px;background:repeating-linear-gradient(to bottom,var(--blue) 0 8px,transparent 8px 14px);margin:2px 0}
+.step:last-child .ln{display:none}
+.step .body{flex:1;background:#fff;border:2px solid #cfe6f5;border-radius:16px;padding:10px 14px;margin-bottom:14px}
+.step .body b{display:block;font-size:1.08rem}
+.step .body .e{font-size:1.5rem;float:right;margin-left:8px}
+.step .body span:not(.e){font-size:.92rem;color:var(--sub)}
+.decide{text-align:center;margin:2px 0 6px}
+.decide .hex{display:inline-block;background:var(--yellow);color:#4a3b00;font-weight:700;font-size:1.15rem;padding:12px 28px;border-radius:99px;box-shadow:0 3px 0 #e0b800}
+.decide .arr{font-size:1.5rem;color:var(--orange);line-height:1;margin-top:4px;letter-spacing:.6em}
+.branches{display:grid;grid-template-columns:1fr;gap:12px;margin:6px 0 10px}
+.br{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit;border-radius:18px;padding:12px 14px;border:3px solid}
+.br .face{font-size:2.4rem;flex:none}
+.br .lab{font-weight:700;font-size:.9rem}
+.br b{display:block;font-size:1.1rem;line-height:1.4}
+.br span.s{font-size:.9rem;color:var(--sub);display:block;line-height:1.5}
+.br.ok{border-color:var(--green);background:var(--green2)}.br.ok .lab{color:var(--green)}
+.br.mid{border-color:var(--orange);background:var(--orange2)}.br.mid .lab{color:var(--orange)}
+.br.ng{border-color:var(--red);background:var(--red2)}.br.ng .lab{color:var(--red)}
+.endcard{display:flex;gap:12px;align-items:center;background:#fff;border:2px dashed #b8b0a6;border-radius:18px;padding:12px 14px;margin:6px 0 8px}
+.endcard .e{font-size:2rem}
+.endcard b{display:block}.endcard span.s{font-size:.9rem;color:var(--sub)}
+/* numbered list cards */
+.items{display:grid;gap:12px;margin:10px 0}
+.item{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;align-items:flex-start}
+.item .ico{flex:none;width:52px;height:52px;border-radius:16px;background:var(--orange2);display:flex;align-items:center;justify-content:center;font-size:1.8rem}
+.item b{display:block;font-size:1.05rem;line-height:1.45}
+.item span.s{font-size:.95rem;color:var(--sub);display:block;line-height:1.6}
+/* stairs */
+.stairs{display:grid;gap:8px;margin:10px 0}
+.stair{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.stair .lv{flex:none;font-size:.78rem;font-weight:700;color:#fff;background:var(--green);border-radius:8px;padding:2px 8px;white-space:nowrap}
+.stair:nth-child(2) .lv{background:#6bb34a}.stair:nth-child(3) .lv{background:#e0a21b}.stair:nth-child(4) .lv{background:var(--orange)}
+.stair b{line-height:1.4}.stair span.s{display:block;font-size:.88rem;color:var(--sub);line-height:1.4}
+.stair .e{font-size:1.6rem;flex:none;margin-left:auto}
+.gridchips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.gc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 10px;display:flex;gap:8px;align-items:center;line-height:1.35}
+.gc .e{font-size:1.6rem;flex:none}.gc b{font-size:.92rem;display:block}.gc span.s{font-size:.8rem;color:var(--sub)}
+.good{list-style:none;padding-left:0}.good li{margin:8px 0}
+/* chat */
+.chat{display:flex;flex-direction:column;gap:10px;margin:10px 0}
+.msg{display:flex;gap:8px;align-items:flex-start}
+.msg .av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue2);display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+.msg .bub{background:var(--blue);color:#fff;border-radius:6px 18px 18px 18px;padding:10px 14px;font-size:.98rem;line-height:1.7}
+.msg.co{flex-direction:row-reverse}.msg.co .av{background:var(--orange2)}
+.msg.co .bub{background:var(--orange2);color:var(--ink);border:2px solid var(--orange);border-radius:18px 6px 18px 18px}
+.msg .nm{font-size:.74rem;color:var(--sub);display:block;margin-bottom:2px}
+/* 3 step visit */
+.tl{display:grid;gap:10px;margin:10px 0}
+.tlc{background:#fff;border:2px solid #cfe6f5;border-radius:18px;padding:12px 14px;display:flex;gap:12px}
+.tlc .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.tlc b{display:block}.tlc span.s{font-size:.95rem;color:var(--sub);display:block;line-height:1.6}
 /* video */
-.vid{max-width:340px;margin:12px auto;background:#000;border-radius:14px;overflow:hidden}
+.vid{max-width:320px;margin:12px auto;background:#000;border-radius:18px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .vid video{display:block;width:100%;height:auto}
-.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.thumbs img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
-.pages{display:flex;flex-direction:column;gap:10px;margin:8px 0}.pages img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}.hint{font-size:.85rem;color:var(--sub);margin:4px 0}
+.vcap{text-align:center;font-weight:700;margin:18px 0 2px}
+.vsub{text-align:center;font-size:.9rem;color:var(--sub);margin:0 0 4px}
+.pages{display:flex;flex-direction:column;gap:10px;margin:8px 0}.pages img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;display:block}
+.hint{font-size:.85rem;color:var(--sub);margin:4px 0}
+img.full{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+/* pricing */
+.tier{display:flex;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0}
+.tier .amt{flex:none;width:96px;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;padding:10px 4px;text-align:center}
+.tier .amt big{font-size:1.6rem;line-height:1.1}.tier .amt small{font-size:.78rem}
+.tier .t10{background:#c9971c}.tier .t5{background:#7a8fa6}.tier .t3{background:#c47a3d}.tier .t1{background:#3f9d7a}
+.tier .txt{padding:10px 14px;line-height:1.6;font-size:.95rem}
+.tier .txt b{display:block;font-size:1.02rem}
+.tier .txt span.s{color:var(--sub);font-size:.85rem;display:block}
+.flowrow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0;text-align:center}
+.flowrow div{background:#fff;border:2px solid #cfe6f5;border-radius:14px;padding:10px 4px;font-size:.85rem;font-weight:700;line-height:1.4}
+.flowrow .e{display:block;font-size:1.8rem}
+.dlabel{display:inline-block;background:var(--yellow);color:#4a3b00;font-weight:700;border-radius:99px;padding:2px 14px;margin:6px 0 2px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;line-height:1.5}
+details p{margin:8px 0 2px;font-size:.98rem}
 .totop{position:fixed;right:12px;bottom:14px;z-index:20;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:.95rem}
-img.full{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.95rem}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:#eef6fc;white-space:nowrap}
-td.amt{font-weight:700;font-size:1.1rem;color:var(--blue);white-space:nowrap}
-.say{background:#eef6fc;border-left:5px solid var(--blue);border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.98rem}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:8px 0}
-summary{font-weight:700;cursor:pointer}
-footer{margin-top:32px;padding:20px 0 40px;background:#fff;border-top:1px solid var(--line);font-size:.85rem;color:var(--sub)}
+footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid var(--line);font-size:.85rem;color:var(--sub)}
 </style>
 </head>
 <body>
@@ -74,271 +139,273 @@ footer{margin-top:32px;padding:20px 0 40px;background:#fff;border-top:1px solid 
   <div class="wrap">
     <small>かたのこどもフェスタ ／ 単Ｐ会長のみなさまへ</small>
     <h1>企業訪問ガイド</h1>
-    <p>地域の企業・お店を訪ねて、<b>「こども×企業ブース」に共感して一緒にやってくれる仲間</b>を探しましょう。むずかしそうなときは、<b>協賛のお願い</b>へご案内します。</p>
+    <p>地域の企業・お店を訪ねて、<b>こども×企業ブースに共感してくれる仲間</b>を探しましょう。</p>
+    <div class="chips"><span class="chip">📅 2027年3月22日（月・祝）</span><span class="chip">🧒 小学生・中学生</span><span class="chip">⏰ 申込は12/25まで</span></div>
+    <img class="ill" src="assets/img/ill-hero.jpg" alt="">
   </div>
 </header>
 
 <nav><div class="wrap">
-  <a href="#flow">流れ</a>
-  <a href="#docs">見る資料</a>
-  <a href="#mind">心得</a>
-  <a href="#talk">声かけ先・伝え方</a>
-  <a href="#kyosan">協賛</a>
-  <a href="#faq">Q&amp;A</a>
+  <a href="#flow">🧭 流れ</a>
+  <a href="#docs">📄 見る資料</a>
+  <a href="#mind">💛 心得</a>
+  <a href="#talk">📞 声かけ・伝え方</a>
+  <a href="#kyosan">🎁 協賛</a>
+  <a href="#faq">❓ Q&amp;A</a>
 </div></nav>
 
 <main class="wrap">
 
 <section id="about">
-  <h2>今回お願いしたいこと</h2>
-  <p class="lead">会長のみなさまに、<b>ご自身の周りの企業・お店</b>へ声をかけていただきます。</p>
-  <div class="key">お願いして「やってもらう」のではなく、<br>「子どもたちのために、やりたい！」と言ってくれる企業を見つけることが目的です。</div>
-  <div class="card">
-    <b>こども×企業ブースとは</b>
+  <div class="sh"><div class="ic">🎯</div><h2>今回お願いしたいこと</h2></div>
+  <p class="lead">ご自身の周りの<b>企業・お店</b>に、声をかけてください。</p>
+  <div class="key">「やってもらう」お願いではなく、<br>「子どものために、やりたい！」と言ってくれる<br>仲間を見つけることが目的です。</div>
+  <div class="trio">
+    <div><span class="e">🤝</span>同じ想いの<br>仲間を探す</div>
+    <div><span class="e">📝</span>企画案は<br>いりません</div>
+    <div><span class="e">😊</span>売上より笑顔<br>信じて見守る</div>
+  </div>
+  <img class="ill-box" src="assets/img/ill-about.jpg" alt="">
+  <div class="card soft">
+    <h4>こども×企業ブースとは？</h4>
     <ul>
-      <li>地域の企業・お店が、<b>仕事や想い</b>を子どもたち（<b>小学生・中学生</b>）に紹介し、一緒にブースをつくります。</li>
-      <li>当日 <b>2027年3月22日（月・祝）</b> いきいきランド交野（屋外）。</li>
-      <li>企業さまには<b>企画案の用意は不要</b>。子どもの募集・組み合わせ・保護者連絡は主催（PTA）が行います。</li>
-      <li>合言葉は<b>「売上より笑顔、信じて見守る」</b>。</li>
+      <li>企業・お店が<b>仕事や想い</b>を子どもたちに紹介</li>
+      <li>子どもたちと<b>一緒にブースをつくる</b></li>
+      <li>当日は <b>3月22日（月・祝）いきいきランド交野</b></li>
+      <li>子どもの募集・保護者連絡は<b>PTAが担当</b></li>
     </ul>
   </div>
-  <div class="warn">⏰ <b>こども×企業ブースの申込締切は 12月25日（金）</b>です。声かけはお早めに。</div>
+  <div class="warn"><span class="big">⏰</span><div><b>申込の締切は 12月25日（金）</b><br>声かけは、お早めに！</div></div>
 </section>
 
 <section id="flow">
-  <h2>企業訪問の流れ</h2>
-  <p>各カードをタップすると、その説明へ移動します。</p>
-  <div class="flow">
-    <a class="node" href="#docs"><b><span class="n">1</span>資料を見る</b><span>チラシ・進め方を確認（5分）</span></a>
-    <div class="arrow">▼</div>
-    <a class="node" href="#mind"><b><span class="n">2</span>心得を見る</b><span>アポ取り電話の前に必ず（3分）</span></a>
-    <div class="arrow">▼</div>
-    <a class="node" href="#target"><b><span class="n">3</span>声をかける企業を決める</b><span>自分の周りで「子どものために」と思ってくれそうなところ（例はこちら）</span></a>
-    <div class="arrow">▼</div>
-    <a class="node" href="#talk"><b><span class="n">4</span>アポ取りの電話</b><span>10分ほどお時間をください、とお願いする</span></a>
-    <div class="arrow">▼</div>
-    <a class="node" href="#talk"><b><span class="n">5</span>訪問して、想いを伝える</b><span>まず「企画に込めた思い」→ 共感してもらえたら一緒に</span></a>
-    <div class="arrow">▼</div>
-    <div class="node dec"><b><span class="n">？</span>相手の反応は？</b></div>
-    <div class="arrow">▼ ▼ ▼</div>
-    <div class="branches">
-      <a class="br ok" href="#ok"><div class="lab">◎ 共感・やってみたい</div><b>ブースへ参画</b><span>ヒアリングシートを渡す → <b>12/25まで</b>にLINEで申込</span></a>
-      <a class="br mid" href="#mid"><div class="lab">△ 迷っている</div><b>資料を渡して再連絡</b><span>概要チラシを置いて、数日後に一言フォロー</span></a>
-      <a class="br ng" href="#kyosan"><div class="lab">× ブースは難しそう</div><b>協賛のお願いへ</b><span>1／3／5／10万円・景品 ＜<b>2/20まで</b>＞</span></a>
-    </div>
-    <div class="arrow">▼</div>
-    <div class="node" style="border-color:#999;text-align:center"><b>どの場合も、お礼を伝えて終了</b><span>断られても、お話を聞いてくれたことに感謝。無理な押しはしません。</span></div>
+  <div class="sh b"><div class="ic">🧭</div><h2>企業訪問の流れ</h2></div>
+  <p class="hint">カードをタップすると、くわしい説明へ移動します。</p>
+  <div class="steps">
+    <a class="step" href="#docs"><div class="lft"><div class="num">1</div><div class="ln"></div></div><div class="body"><span class="e">📄</span><b>資料を見る</b><span>チラシと進め方を確認（5分）</span></div></a>
+    <a class="step" href="#mind"><div class="lft"><div class="num">2</div><div class="ln"></div></div><div class="body"><span class="e">💛</span><b>心得を見る</b><span>電話の前に動画で（約2分）</span></div></a>
+    <a class="step" href="#target"><div class="lft"><div class="num">3</div><div class="ln"></div></div><div class="body"><span class="e">🎯</span><b>声をかける先を決める</b><span>知っている人のお店から</span></div></a>
+    <a class="step" href="#tel"><div class="lft"><div class="num">4</div><div class="ln"></div></div><div class="body"><span class="e">📞</span><b>アポ取りの電話</b><span>「10分ほど」お時間をお願い</span></div></a>
+    <a class="step" href="#visit"><div class="lft"><div class="num">5</div><div class="ln"></div></div><div class="body"><span class="e">🏢</span><b>訪問して、想いを伝える</b><span>まず想い、次にお願い</span></div></a>
   </div>
 
-  <h3 id="ok">◎ 共感・参画してもらえたとき</h3>
-  <div class="card"><ol>
-    <li>ヒアリングシート（下の資料）をお渡しし、書ける範囲で記入してもらう</li>
-    <li><b>12月25日（金）まで</b>に、交野市PTA協議会の公式LINEへ連絡・申込（チラシのQRから）</li>
-    <li>その後は、運営がマッチングと打合せ日程を調整します（1〜2月に事前打合せ）</li>
-  </ol></div>
-  <a class="btn" href="assets/docs/hearing-sheet.pdf" target="_blank" rel="noopener">📄 ヒアリングシート（PDF）を別タブで開く</a>
+  <div class="decide"><div class="hex">❓ 相手の反応は？</div><div class="arr">▼ ▼ ▼</div></div>
+  <div class="branches">
+    <a class="br ok" href="#ok"><span class="face">😊</span><div><div class="lab">◎ 共感・やってみたい</div><b>ブースに参加</b><span class="s">ヒアリングシートを渡す → 12/25までに申込</span></div></a>
+    <a class="br mid" href="#mid"><span class="face">🤔</span><div><div class="lab">△ 迷っている</div><b>資料を渡して再連絡</b><span class="s">チラシを置いて、数日後に一言</span></div></a>
+    <a class="br ng" href="#kyosan"><span class="face">🙏</span><div><div class="lab">× ブースは難しい</div><b>協賛のお願いへ</b><span class="s">1／3／5／10万円・景品（2/20まで）</span></div></a>
+  </div>
+  <div class="endcard"><span class="e">🌸</span><div><b>どの場合も、最後は笑顔でお礼</b><span class="s">断られても大丈夫。無理に押さず、感謝を伝えて終わります。</span></div></div>
 
-  <h3 id="mid">△ 迷っているとき</h3>
-  <div class="card"><ul>
-    <li>「企業向け概要チラシ」を渡して、<b>数日後に一言</b>連絡してよいか聞く。</li>
-    <li>「ブースは難しくても、<b>協賛・景品のかたち</b>でも大歓迎です」と伝える（企業コラボ部会の方針）。</li>
-  </ul></div>
+  <h3 id="ok">😊 共感してもらえたとき</h3>
+  <div class="card ok">
+    <div class="flowrow">
+      <div><span class="e">📋</span>ヒアリング<br>シートを渡す</div>
+      <div><span class="e">📱</span>12/25までに<br>公式LINEで申込</div>
+      <div><span class="e">🤝</span>運営が<br>組み合わせ</div>
+    </div>
+    <p style="margin:6px 0 0;font-size:.95rem">申込後は、運営が子どもたちとの組み合わせと打合せ日程（1〜2月）を調整します。</p>
+  </div>
+  <a class="btn" href="assets/docs/hearing-sheet.pdf">📄 ヒアリングシートを開く</a>
+
+  <h3 id="mid">🤔 迷っているとき</h3>
+  <div class="card mid">
+    <ul style="margin:0">
+      <li>「企業向けチラシ」を渡して、<b>数日後に一言</b>連絡してよいか聞く</li>
+      <li>「ブースが難しくても、<b>協賛・景品</b>での応援も大歓迎です」と伝える</li>
+    </ul>
+  </div>
 </section>
 
 <section id="docs">
-  <h2>見るべき資料</h2>
-  <p>まず上から順に。スマホで見やすいよう、開くとそのまま読めます。</p>
+  <div class="sh"><div class="ic">📄</div><h2>見るべき資料</h2></div>
+  <p class="hint">画像をタップすると、PDFが別タブで開きます。</p>
 
   <div class="card">
-    <b><span class="tag t-blue">必読</span>① 企業向け概要チラシ（こども×企業ブース 出店ガイド）</b>
-    <p style="margin:6px 0">企業さまにお渡しするチラシです。出店料・流れ・雨天の扱いが載っています。</p>
-    <div class="pages"><a href="assets/docs/kigyo-gaiyo-flyer.pdf" target="_blank" rel="noopener"><img src="assets/img/kigyo-flyer-1.jpg" alt="企業向け概要チラシ 1ページ目" loading="lazy"></a><a href="assets/docs/kigyo-gaiyo-flyer.pdf" target="_blank" rel="noopener"><img src="assets/img/kigyo-flyer-2.jpg" alt="企業向け概要チラシ 2ページ目" loading="lazy"></a></div>
-    <p class="hint">画像をタップすると、PDFが別タブで開きます。</p>
-    <a class="btn" href="assets/docs/kigyo-gaiyo-flyer.pdf" target="_blank" rel="noopener">PDFを別タブで開く（印刷もOK）</a>
+    <h4><span class="tag t-blue">必読</span>① 企業向けチラシ</h4>
+    <p style="margin:0 0 6px;font-size:.95rem">企業さまにお渡しするチラシ。出店料・流れ・雨天の扱い。</p>
+    <div class="pages"><a href="assets/docs/kigyo-gaiyo-flyer.pdf"><img src="assets/img/kigyo-flyer-1.jpg" alt="企業向けチラシ 1ページ目" loading="lazy"></a><a href="assets/docs/kigyo-gaiyo-flyer.pdf"><img src="assets/img/kigyo-flyer-2.jpg" alt="企業向けチラシ 2ページ目" loading="lazy"></a></div>
+    <a class="btn" href="assets/docs/kigyo-gaiyo-flyer.pdf">PDFを開く（印刷もOK）</a>
   </div>
 
   <div class="card">
-    <b><span class="tag t-blue">必読</span>② 企業コラボ部会の進め方</b>
-    <p style="margin:6px 0">企業への声かけ → 子どもの募集 → 組み合わせ、の全体像と「例えばこんなブース」。</p>
-    <div class="pages"><a href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener"><img src="assets/img/bukai-1.jpg" alt="企業コラボ部会の進め方 1ページ目" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener"><img src="assets/img/bukai-2.jpg" alt="企業コラボ部会の進め方 2ページ目" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener"><img src="assets/img/bukai-3.jpg" alt="企業コラボ部会の進め方 3ページ目" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener"><img src="assets/img/bukai-4.jpg" alt="企業コラボ部会の進め方 4ページ目" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener"><img src="assets/img/bukai-5.jpg" alt="企業コラボ部会の進め方 5ページ目" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener"><img src="assets/img/bukai-6.jpg" alt="企業コラボ部会の進め方 6ページ目" loading="lazy"></a></div>
-    <a class="btn" href="assets/docs/kigyo-bukai-susumekata.pdf" target="_blank" rel="noopener">PDFを別タブで開く（6ページ）</a>
+    <h4><span class="tag t-blue">必読</span>② 企業コラボ部会の進め方</h4>
+    <p style="margin:0 0 6px;font-size:.95rem">全体像と「例えばこんなブース」。</p>
+    <div class="pages"><a href="assets/docs/kigyo-bukai-susumekata.pdf"><img src="assets/img/bukai-1.jpg" alt="進め方 1" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf"><img src="assets/img/bukai-2.jpg" alt="進め方 2" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf"><img src="assets/img/bukai-3.jpg" alt="進め方 3" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf"><img src="assets/img/bukai-4.jpg" alt="進め方 4" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf"><img src="assets/img/bukai-5.jpg" alt="進め方 5" loading="lazy"></a><a href="assets/docs/kigyo-bukai-susumekata.pdf"><img src="assets/img/bukai-6.jpg" alt="進め方 6" loading="lazy"></a></div>
+    <a class="btn" href="assets/docs/kigyo-bukai-susumekata.pdf">PDFを開く（6ページ）</a>
   </div>
 
   <div class="card">
-    <b><span class="tag t-org">訪問で使う</span>③ ヒアリングシート</b>
-    <p style="margin:6px 0">企業さまに書いてもらうシート（申込ではなく、想いと提供できることの確認用）。</p>
-    <div class="pages"><a href="assets/docs/hearing-sheet.pdf" target="_blank" rel="noopener"><img src="assets/img/hearing-1.jpg" alt="ヒアリングシート 1ページ目" loading="lazy"></a><a href="assets/docs/hearing-sheet.pdf" target="_blank" rel="noopener"><img src="assets/img/hearing-2.jpg" alt="ヒアリングシート 2ページ目" loading="lazy"></a><a href="assets/docs/hearing-sheet.pdf" target="_blank" rel="noopener"><img src="assets/img/hearing-3.jpg" alt="ヒアリングシート 3ページ目" loading="lazy"></a></div>
-    <a class="btn alt" href="assets/docs/hearing-sheet.pdf" target="_blank" rel="noopener">PDFを別タブで開く（3ページ）</a>
+    <h4><span class="tag t-org">訪問で使う</span>③ ヒアリングシート</h4>
+    <p style="margin:0 0 6px;font-size:.95rem">企業さまに書いてもらうシート（申込ではなく、想いと提供できることの確認用）。</p>
+    <div class="pages"><a href="assets/docs/hearing-sheet.pdf"><img src="assets/img/hearing-1.jpg" alt="ヒアリングシート 1" loading="lazy"></a><a href="assets/docs/hearing-sheet.pdf"><img src="assets/img/hearing-2.jpg" alt="ヒアリングシート 2" loading="lazy"></a><a href="assets/docs/hearing-sheet.pdf"><img src="assets/img/hearing-3.jpg" alt="ヒアリングシート 3" loading="lazy"></a></div>
+    <a class="btn alt" href="assets/docs/hearing-sheet.pdf">PDFを開く（3ページ）</a>
   </div>
 
   <div class="card">
-    <b><span class="tag t-red">断られたら</span>④ 協賛依頼チラシ</b>
-    <p style="margin:6px 0">ブースが難しいときのご案内。内容は下の「協賛」に整理しています。</p>
+    <h4><span class="tag t-red">断られたら</span>④ 協賛依頼チラシ</h4>
+    <p style="margin:0 0 6px;font-size:.95rem">ブースが難しいときのご案内。内容は「協賛」にまとめています。</p>
     <div class="pages"><img src="assets/img/kyosan-flyer-1.jpg" alt="協賛依頼チラシ 1ページ目" loading="lazy"><img src="assets/img/kyosan-menu.jpg" alt="協賛メニュー" loading="lazy"></div>
-    <p style="font-size:.85rem;color:var(--sub);margin:6px 0 0">※ 振込先・QRを含む印刷用の完全版は、運営からお渡しします。（2026年12月10日版）</p>
+    <p class="hint">※ 振込先・QRつきの印刷用は、運営からお渡しします（2026年12月10日版）。</p>
   </div>
 </section>
 
 <section id="mind">
-  <h2>心得（電話の前・訪問の前に）</h2>
-  <h3>🎬 心得動画（約1分40秒）</h3>
-  <p>アポ取りの電話をかける前に、まずこの動画を。（<b>音声あり</b>）</p>
+  <div class="sh"><div class="ic">💛</div><h2>心得</h2></div>
+  <p class="lead">電話をかける前に、この動画を見てください。</p>
+  <p class="vcap">🎬 心得動画（約1分40秒）</p>
   <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/shinnoe_poster.jpg"><source src="assets/video/shinnoe.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
-  <h3>文字で確認</h3>
-  <div class="card">
-    <ol>
-      <li><b>「お願い」ではなく「お誘い」</b><br>やってもらうのではなく、<b>同じ想いの仲間を探している</b>という気持ちで。</li>
-      <li><b>最初に伝えるのは「想い」</b><br>金額や条件の前に、<b>子どもたちのために何ができるか</b>。「人を笑顔にする喜び」「誰かのためが夢の芽になる」。</li>
-      <li><b>企画案は要らない</b><br>企業さまが準備するのは、仕事の紹介と、受入れ可能な人数・日程・条件を教えることだけ。</li>
-      <li><b>時間は短く</b><br>お願いするのは「10分ほど」。長居はしない。相手の都合が最優先です。</li>
-      <li><b>断られても大丈夫</b><br>話を聞いてもらえただけで、フェスタを知ってもらえました。感謝を伝え、<b>協賛・景品</b>の入口をそっと案内。</li>
-      <li><b>約束できないことは言わない</b><br>来場者数は<b>見込み（未確定）</b>。決まっていないことは「検討中です」と正直に。</li>
-    </ol>
+  <p class="vsub">音声あり</p>
+
+  <h3>📝 文字で確認</h3>
+  <div class="items">
+    <div class="item"><div class="ico">💌</div><div><b>「お願い」ではなく「お誘い」</b><span class="s">やってもらうのではなく、同じ想いの仲間を探す気持ちで。</span></div></div>
+    <div class="item"><div class="ico">💡</div><div><b>最初に伝えるのは「想い」</b><span class="s">金額や条件より先に、「子どもたちのために何ができるか」。</span></div></div>
+    <div class="item"><div class="ico">🙌</div><div><b>企画案はいりません</b><span class="s">お願いするのは、仕事の紹介と、受け入れられる人数・日程を教えてもらうこと。</span></div></div>
+    <div class="item"><div class="ico">⏱️</div><div><b>時間は短く（10分ほど）</b><span class="s">相手の都合が最優先。長居はしません。</span></div></div>
+    <div class="item"><div class="ico">🌸</div><div><b>断られても大丈夫</b><span class="s">話を聞いてもらえただけで、フェスタを知ってもらえました。感謝を伝え、協賛・景品をそっと案内。</span></div></div>
+    <div class="item"><div class="ico">🤫</div><div><b>決まっていないことは「検討中」</b><span class="s">来場者数は見込み（未確定）。正直に伝えましょう。</span></div></div>
   </div>
-  <div class="warn"><b>言い方の約束</b><ul style="margin:6px 0">
-    <li>対象は<b>小学生・中学生</b>です。</li>
-    <li>売上より<b>笑顔</b>。「儲かります」などの言い方はしない。</li>
-  </ul></div>
+  <div class="card soft"><b>言い方の約束</b><ul style="margin:6px 0 0"><li>対象は<b>小学生・中学生</b>です。</li><li>売上より<b>笑顔</b>。「儲かります」などの言い方はしません。</li></ul></div>
 </section>
 
 <section id="talk">
-  <h2>伝え方のイメージ</h2>
+  <div class="sh g"><div class="ic">📞</div><h2>声かけ先と伝え方</h2></div>
 
-  <h3 id="target">🎯 まず、どこに声をかける？</h3>
-  <div class="key">迷ったら、<b>「自分が顔を出せる・話しやすい」ところ</b>から。いきなり知らない会社より、知っている人のお店がいちばん話が進みます。</div>
-  <div class="card">
-    <b>声をかけやすい順（おすすめ）</b>
-    <ol>
-      <li><b>ご自身・ご家族のお店や会社</b></li>
-      <li><b>保護者・知り合いの勤め先やお店</b>（学校の保護者さんの職場など）</li>
-      <li><b>よく行く地元のお店</b>（パン屋、花屋、美容室、飲食店、自転車店 など）</li>
-      <li><b>PTAや地域行事に協力してくれている企業・団体</b>（商工会議所、ライオンズクラブ、JC、工業会、商業連盟のつながりも）</li>
-    </ol>
+  <h3 id="target">🎯 どこに声をかける？</h3>
+  <div class="key">迷ったら、<b>自分が顔を出せる・話しやすいところ</b>から。<br>知っている人のお店が、いちばん話が進みます。</div>
+  <img class="ill-box" src="assets/img/ill-shops.jpg" alt="">
+  <p class="vcap" style="text-align:left">声をかけやすい順</p>
+  <div class="stairs">
+    <div class="stair"><span class="lv">まずここ</span><div><b>自分・家族のお店や会社</b></div><span class="e">🏠</span></div>
+    <div class="stair"><span class="lv">次に</span><div><b>保護者・知り合いの勤め先</b><span class="s">学校の保護者さんの職場など</span></div><span class="e">👨‍👩‍👧</span></div>
+    <div class="stair"><span class="lv">その次</span><div><b>よく行く地元のお店</b><span class="s">パン屋・花屋・美容室・飲食店など</span></div><span class="e">🛍️</span></div>
+    <div class="stair"><span class="lv">さらに</span><div><b>協力してくれる企業・団体</b><span class="s">商工会議所・ライオンズクラブ・JC・工業会・商業連盟</span></div><span class="e">🏛️</span></div>
   </div>
-  <div class="card">
-    <b>こんなところがいい（目安）</b>
-    <ul>
-      <li>✅ 子どもたちに<b>仕事を見せたり、体験・ものづくりにできる</b>（パンをつくる、花束をつくる、髪型カード、木のイス、点検ピット など）</li>
-      <li>✅ <b>地域に根ざした</b>お店・会社（交野市内、近隣）</li>
-      <li>✅ <b>代表や店長に直接お話しできる</b>（その場で決められる）</li>
-      <li>✅ 「子どものために」「地域のために」という<b>想いに共感してくれそう</b></li>
-      <li>✅ すでに学校・PTA・地域の行事に<b>協力的</b></li>
-      <li>✅ ブースは難しくても<b>協賛・景品なら応援してくれそう</b>（規模の大きい会社・老舗・チェーン店の地元店など）</li>
-    </ul>
-  </div>
-  <details><summary>こんな業種は例があります（タップで開く）</summary>
-    <ul>
-      <li>美容室・サロン：ハンドケア・髪型カード</li>
-      <li>鍼灸整骨院：姿勢チェック・立ち方クイズ</li>
-      <li>工務店・建築：木のイス・お店づくり</li>
-      <li>福祉施設・福祉用具：車いす体験</li>
-      <li>銀行・信用金庫：フェスタ銀行（模擬通貨）</li>
-      <li>パン屋・カフェ、飲食店・菓子店：限定パンづくり、新メニュー</li>
-      <li>塗装会社：塗装ワークショップ</li>
-      <li>農家・食品事業者：交野のミニ直売所</li>
-      <li>花屋：ミニ花束づくり</li>
-      <li>印刷・デザイン：フェスタ記念カード</li>
-      <li>自転車店：自転車の点検ピット</li>
-      <li>リサイクル事業者：分別ステーション</li>
-      <li>新聞社・地域メディア：フェスタ編集部</li>
-    </ul>
-  </details>
-  <div class="card">
-    <b>声をかけるときのコツ</b>
-    <ul>
-      <li>お店は<b>お昼や夕方の忙しい時間を避けて</b>（アポ電話で都合のよい時間を聞く）</li>
-      <li>1回で決めようとしない。<b>まず知ってもらう</b>ことが第一歩</li>
-      <li>食べ物を扱うところは、営業許可・届出が必要なことだけ伝えておく（くわしくは事前打合せで）</li>
-    </ul>
-  </div>
-  <h3>🎬 企業への声かけの方法（約2分）</h3>
-  <p>企画の想いを伝える順番と雰囲気がつかめます。（<b>音声あり</b>）</p>
-  <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/kakegoe_poster.jpg"><source src="assets/video/kakegoe.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
 
-  <h3>🎬 伝え方のイメージ動画（約2分20秒）</h3>
-  <p>電話 → 訪問 → 迷われたとき → 協賛へ、のやり取りの例です。（<b>音声あり</b>・セリフは例です）</p>
+  <h3>✅ こんなところがいい</h3>
+  <div class="card"><ul class="good" style="margin:0">
+    <li>✅ 仕事を<b>見せたり、体験・ものづくり</b>にできる</li>
+    <li>✅ <b>地域に根ざした</b>お店・会社（交野市内・近隣）</li>
+    <li>✅ <b>代表や店長に直接</b>話せる（その場で決められる）</li>
+    <li>✅ 「子どものため」「地域のため」に<b>共感してくれそう</b></li>
+    <li>✅ すでに学校・PTA・地域行事に<b>協力的</b></li>
+    <li>✅ ブースは難しくても<b>協賛・景品なら応援</b>してくれそう</li>
+  </ul></div>
+
+  <h3>🧩 こんな業種の例があります</h3>
+  <div class="gridchips">
+    <div class="gc"><span class="e">💇</span><div><b>美容室</b><span class="s">ハンドケア・髪型カード</span></div></div>
+    <div class="gc"><span class="e">🧑‍⚕️</span><div><b>整骨院</b><span class="s">姿勢チェック</span></div></div>
+    <div class="gc"><span class="e">🏠</span><div><b>工務店</b><span class="s">木のイスづくり</span></div></div>
+    <div class="gc"><span class="e">🦽</span><div><b>福祉施設</b><span class="s">車いす体験</span></div></div>
+    <div class="gc"><span class="e">🏦</span><div><b>銀行・信金</b><span class="s">フェスタ銀行</span></div></div>
+    <div class="gc"><span class="e">🍞</span><div><b>パン屋・カフェ</b><span class="s">限定パンづくり</span></div></div>
+    <div class="gc"><span class="e">🍽️</span><div><b>飲食店・菓子店</b><span class="s">新メニュー</span></div></div>
+    <div class="gc"><span class="e">🎨</span><div><b>塗装会社</b><span class="s">塗装ワークショップ</span></div></div>
+    <div class="gc"><span class="e">🥕</span><div><b>農家・食品</b><span class="s">ミニ直売所</span></div></div>
+    <div class="gc"><span class="e">💐</span><div><b>花屋</b><span class="s">ミニ花束づくり</span></div></div>
+    <div class="gc"><span class="e">🖨️</span><div><b>印刷・デザイン</b><span class="s">記念カード</span></div></div>
+    <div class="gc"><span class="e">🚲</span><div><b>自転車店</b><span class="s">点検ピット</span></div></div>
+    <div class="gc"><span class="e">♻️</span><div><b>リサイクル</b><span class="s">分別ステーション</span></div></div>
+    <div class="gc"><span class="e">📰</span><div><b>新聞・地域メディア</b><span class="s">フェスタ編集部</span></div></div>
+  </div>
+
+  <h3>💡 声かけのコツ</h3>
+  <div class="card"><ul style="margin:0">
+    <li>お店は<b>お昼・夕方の忙しい時間を避ける</b>（電話で都合を聞く）</li>
+    <li>1回で決めようとしない。<b>まず知ってもらう</b>ことが第一歩</li>
+    <li>食べ物を扱うところは、営業許可・届出が必要なことだけ伝える</li>
+  </ul></div>
+
+  <h3 id="tel">📞 アポ取りの電話</h3>
+  <p class="vcap" style="margin-top:4px">🎬 伝え方のイメージ動画（約2分20秒）</p>
   <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/tsutaekata_poster.jpg"><source src="assets/video/tsutaekata.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
+  <p class="vsub">電話 → 訪問 → 迷われたとき → 協賛へ ／ 音声あり（セリフは例です）</p>
 
-  <h3>📱 企業さまに見せる説明動画（約3分）</h3>
-  <p>訪問したときに、<b>スマホでそのままお見せしてもOK</b>です。（音声あり）</p>
+  <p class="vcap" style="text-align:left">電話のセリフ例</p>
+  <div class="chat">
+    <div class="msg"><div class="av">🙋</div><div><span class="nm">PTA会長</span><div class="bub">お忙しいところ失礼します。交野市の<b>○○小学校PTA会長の○○</b>です。<br>3月22日に、<b>子どもたちが主役のおまつり「かたのこどもフェスタ」</b>を開きます。<br>地域のお仕事を子どもたちに紹介して、一緒にブースをつくってくださる企業さまを探しています。<br><b>10分ほど</b>、お話しにうかがってもよろしいでしょうか。</div></div></div>
+    <div class="msg co"><div class="av">🧑‍💼</div><div><span class="nm" style="text-align:right">企業の方</span><div class="bub">10分なら大丈夫ですよ。どうぞ。</div></div></div>
+  </div>
+  <p class="hint">※ セリフは例です。ご自分の言葉に言いかえて大丈夫です。</p>
+
+  <h3 id="visit">🏢 訪問での伝え方（3ステップ）</h3>
+  <div class="tl">
+    <div class="tlc"><div class="n">1</div><div><b>企画に込めた「想い」</b><span class="s">「子どもたちが地域の仕事に出会って、将来を考えるきっかけをつくりたい」</span></div></div>
+    <div class="tlc"><div class="n">2</div><div><b>お願いしたいこと</b><span class="s">・仕事の紹介（どんな仕事か／誰の役に立つか／やりがい）<br>・子どもと一緒にブースを考える（企画案は不要）<br>・当日は子どもが主役。大人は「そっと見守る」</span></div></div>
+    <div class="tlc"><div class="n">3</div><div><b>共感してもらえたら</b><span class="s">「一緒にやりましょう！」とヒアリングシートを渡す</span></div></div>
+  </div>
+  <img class="ill-box" src="assets/img/ill-talk.jpg" alt="">
+
+  <p class="vcap">📱 企業さまに見せる説明動画（約3分）</p>
+  <p class="vsub">訪問したとき、スマホでそのままお見せしてもOK ／ 音声あり</p>
   <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/setsumei_poster.jpg"><source src="assets/video/setsumei.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
 
-  <h3>📞 アポ取り電話の例</h3>
-  <div class="say">
-    「お忙しいところ失礼します。交野市の<b>○○小学校PTA会長の○○</b>です。<br>
-    3月22日に、<b>子どもたちが主役のおまつり『かたのこどもフェスタ』</b>を開きます。<br>
-    地域のお仕事を子どもたちに紹介して、一緒にブースをつくってくださる企業さまを探しています。<br>
-    <b>10分ほど</b>、お話しにうかがってもよろしいでしょうか。」
-  </div>
-  <p style="font-size:.9rem;color:var(--sub)">※ 上のセリフは例です。ご自分の言葉に言いかえて大丈夫です。</p>
-
-  <h3>🏢 訪問での伝え方（3ステップ）</h3>
-  <div class="card"><ol>
-    <li><b>企画に込めた思い</b><br>「子どもたちが、地域の仕事に出会い、将来を考えるきっかけをつくりたい」</li>
-    <li><b>どんなことをお願いするか</b><br>
-      ・仕事の紹介（どんな仕事か／誰の役に立つか／やりがい）<br>
-      ・子どもと一緒にブースを考える（企画案は不要）<br>
-      ・当日は、子どもが主役。大人は<b>そっと見守る</b></li>
-    <li><b>共感してもらえたら</b>「一緒にやりましょう！」とヒアリングシートを渡す</li>
-  </ol></div>
+  <p class="vcap">🎬 企業への声かけの方法（約2分）</p>
+  <p class="vsub">企画の想いを伝える順番と雰囲気がつかめます ／ 音声あり</p>
+  <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/kakegoe_poster.jpg"><source src="assets/video/kakegoe.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
 </section>
 
 <section id="kyosan">
-  <h2>ダメだった時は「協賛」のご案内へ</h2>
-  <div class="key">「ブースは難しいけれど、応援したい」という企業さまには、協賛・景品のご案内をお願いします。<br><b>締切：2027年2月20日（土）</b>（協賛・景品とも）</div>
+  <div class="sh r"><div class="ic">🎁</div><h2>ダメだった時は「協賛」へ</h2></div>
+  <div class="key">ブースは難しくても、「応援したい」という企業さまには<br><b>協賛・景品</b>をご案内ください。<br><span class="dlabel">締切 2027年2月20日（土）</span><br><span style="font-size:.9rem;font-weight:400">協賛・景品とも</span></div>
 
-  <h3>📱 企業さまに見せる協賛のお願い動画（約1分40秒）</h3>
-  <p>「協賛のご案内」をするときに、スマホでお見せしてもOKです。（音声あり）</p>
+  <p class="vcap">📱 企業さまに見せる協賛のお願い動画（約1分40秒）</p>
+  <p class="vsub">協賛をご案内するとき、スマホでお見せしてもOK ／ 音声あり</p>
   <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/kyosan-video_poster.jpg"><source src="assets/video/kyosan-video.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
 
-  <h3>ご協賛メニュー</h3>
-  <table>
-    <tr><th>金額</th><th>社名の掲載</th></tr>
-    <tr><td class="amt">10万円</td><td>ステージ正面（大看板 横1800×縦450mm）＋入退場門＋本部テント前（全社一覧）<br>※申込時にPR文（160字）をいただきます</td></tr>
-    <tr><td class="amt">5万円</td><td>ステージ周辺（立て看板にロゴ・社名）＋入退場門＋本部テント前（全社一覧）</td></tr>
-    <tr><td class="amt">3万円</td><td>入退場門（門の左右に1社 横900×縦300mm）＋本部テント前（全社一覧）</td></tr>
-    <tr><td class="amt">1万円</td><td>本部テント前（全社一覧）合同パネル 1枚 横1800×縦900mm</td></tr>
-  </table>
-  <p style="font-size:.85rem;color:var(--sub)">※ 看板・パネルの大きさは目安です。最終のイベント本チラシの裏面にも協賛社名を掲載します（金額に応じた大きさの予定）。掲載位置は会場の都合で変更になる場合があります。</p>
-
+  <h3>💴 ご協賛メニュー</h3>
+  <div class="tier"><div class="amt t10"><big>10万円</big><small>ステージ正面</small></div><div class="txt"><b>ステージ正面の大看板＋入退場門＋本部テント前</b><span class="s">大看板 横1800×縦450mm ／ 申込時にPR文（160字）をいただきます</span></div></div>
+  <div class="tier"><div class="amt t5"><big>5万円</big><small>ステージ周辺</small></div><div class="txt"><b>ステージ横の立て看板＋入退場門＋本部テント前</b><span class="s">立て看板にロゴ・社名を掲示</span></div></div>
+  <div class="tier"><div class="amt t3"><big>3万円</big><small>入退場門</small></div><div class="txt"><b>入退場門＋本部テント前（全社一覧）</b><span class="s">門の左右に掲示（1社 横900×縦300mm）</span></div></div>
+  <div class="tier"><div class="amt t1"><big>1万円</big><small>本部テント前</small></div><div class="txt"><b>本部テント前（全社一覧）</b><span class="s">合同パネルに掲示（1枚 横1800×縦900mm）</span></div></div>
+  <p class="hint">※ 掲示位置は会場の都合で変わることがあります。最終のイベント本チラシの裏面にも、協賛社名を金額に応じた大きさで掲載する予定です。</p>
   <img class="full" src="assets/img/kyosan-menu.jpg" alt="協賛メニュー（チラシ2ページ目）" loading="lazy">
 
   <h3>🎁 抽選会の景品もお願いできます</h3>
-  <div class="card"><ul>
-    <li>協賛金とのセットでも、<b>景品のみでも</b>歓迎です。</li>
-    <li>例：サッカーボール、ゲームカセット、カラーマーカー、ボードゲーム、食事券 など</li>
-    <li>当日、ステージで「○○会社さんからの△△です！」と紹介して子どもに手渡します。</li>
-    <li><b>景品の受取りは、主催者がお伺いします</b>（持ってきていただく必要はありません）。</li>
-  </ul></div>
+  <div class="card mid">
+    <ul style="margin:0">
+      <li><b>景品だけでも大歓迎</b>（協賛金とのセットもOK）</li>
+      <li>例：サッカーボール、ゲームカセット、カラーマーカー、ボードゲーム、食事券</li>
+      <li>当日ステージで「○○会社さんからの△△です！」と紹介して、子どもたちに手渡します</li>
+      <li><b>受取りは、主催者がうかがいます</b>（持ってきていただく必要はありません）</li>
+    </ul>
+  </div>
 
-  <h3>なぜ応援してもらうのか（伝えるポイント）</h3>
-  <div class="card"><ul>
-    <li>子どもたちの<b>挑戦の場に投資してくださる、あたたかい企業</b>として紹介されます。</li>
-    <li>子ども・保護者・地域の方々に、社名を知ってもらう機会になります。</li>
-    <li>初開催。市内の全小中学生の家庭にチラシを3回配布、自治会回覧・掲示板でも周知。来場は約5,000人の見込み（<b>未確定</b>）。</li>
-    <li>いただいた協賛は、会場設営・備品など、子どもたちの挑戦の場づくりに使います。</li>
-  </ul></div>
+  <h3>💬 伝えるポイント</h3>
+  <div class="items">
+    <div class="item"><div class="ico">🌱</div><div><b>挑戦の場に投資する、あたたかい企業</b><span class="s">子どもたちと保護者に、応援する企業として紹介されます。</span></div></div>
+    <div class="item"><div class="ico">📣</div><div><b>社名を知ってもらえる機会</b><span class="s">全小中学生の家庭にチラシ3回配布、自治会回覧・掲示板でも周知。来場は約5,000人の見込み（未確定）。</span></div></div>
+    <div class="item"><div class="ico">🏗️</div><div><b>協賛は、会場づくりに使います</b><span class="s">会場設営・備品など、子どもたちの挑戦の場づくりに。</span></div></div>
+  </div>
 
-  <h3>申込み・お振込み</h3>
-  <div class="card"><ul>
-    <li><b>申込先</b>：交野市PTA協議会。チラシのQRから公式LINEに登録し、案内に沿って申込フォームへ（メールでの問合せも可）</li>
-    <li><b>伝えてもらう内容</b>：貴社名（フリガナ）・担当者名・住所・電話・メール・協賛金額（1/3/5/10万円）・社名掲載の希望の有無・（10万円の方は）PR文160字</li>
-    <li><b>お振込み</b>：振込先は協賛依頼チラシに記載（企業さまへお渡しください）</li>
-    <li><b>領収書</b>：但し書きは空欄でお渡し（寄付・広告費など貴社に合わせて記入）</li>
-  </ul></div>
+  <h3>📮 申込み・お振込み</h3>
+  <div class="flowrow">
+    <div><span class="e">📱</span>チラシのQRから<br>公式LINEに登録</div>
+    <div><span class="e">📝</span>案内に沿って<br>申込フォームへ</div>
+    <div><span class="e">🏦</span>お振込み<br>（チラシに記載）</div>
+  </div>
+  <div class="card">
+    <ul style="margin:0">
+      <li>お知らせいただく内容：貴社名（フリガナ）・担当者名・住所・電話・メール・協賛金額・社名掲載の希望（10万円の方はPR文160字も）</li>
+      <li>領収書の但し書きは空欄でお渡しします（寄付・広告費など貴社に合わせて記入）</li>
+      <li>メールでの問合せも可</li>
+    </ul>
+  </div>
 </section>
 
 <section id="faq">
-  <h2>よくある質問</h2>
-  <details><summary>ブースの費用は？</summary><p>1ブース10,000円（場所代3,000円＋協賛金7,000円）です。区画は間口3m×奥行2m。</p></details>
-  <details><summary>テントや机は？</summary><p>テントは主催者がすべて無償で用意します（ウエイトも主催者）。机・椅子はお持ちいただきます。電源の供給はありません（必要ならポータブル電源など）。</p></details>
-  <details><summary>企画を考えてこないとダメ？</summary><p>不要です。仕事を紹介し、子どもと一緒に考えます。受入れ可能な人数・日程・条件を教えていただくだけで大丈夫です。</p></details>
-  <details><summary>子どもはどう集まる？</summary><p>子どもの募集・組み合わせ・集合解散・保護者連絡は主催者（PTA）が行います。運営メンバーの子どもの参加費は無料です。</p></details>
-  <details><summary>売上はどうなる？</summary><p>ブースの運営費に充ててください（企業さまの収入になります）。売上より笑顔を大切にするイベントです。</p></details>
-  <details><summary>雨の日は？</summary><p>約5mmの雨が見込まれる場合は中止です。判断は3月21日23時までにメール等でお知らせします。中止の場合、出店料は返金できます（振込手数料のみご負担）。5月ごろ、次年度メンバー中心で仕切り直しの開催となる場合がありますが、日程・場所は未定で確約はできません。</p></details>
-  <details><summary>食べ物を扱う場合は？</summary><p>営業許可・届出等が必要です。事前打合せでご相談ください。</p></details>
-  <details><summary>取り消したいと言われたら？</summary><p>出店者のお取消しは2月22日までです。以降は返金できません。</p></details>
-  <details><summary>写真は撮られる？</summary><p>撮影した写真は広報・記録に使用することがあります。</p></details>
+  <div class="sh"><div class="ic">❓</div><h2>よくある質問</h2></div>
+  <details><summary>💴 ブースの費用は？</summary><p>1ブース10,000円（場所代3,000円＋協賛金7,000円）。区画は間口3m×奥行2mです。</p></details>
+  <details><summary>⛺ テントや机は？</summary><p>テントは主催者がすべて無償で用意します（ウエイトも主催者）。机・椅子はお持ちください。電源の供給はありません（必要ならポータブル電源など）。</p></details>
+  <details><summary>📝 企画を考えてこないとダメ？</summary><p>不要です。仕事を紹介し、子どもと一緒に考えます。受け入れ可能な人数・日程・条件を教えてもらうだけで大丈夫です。</p></details>
+  <details><summary>🧒 子どもはどう集まる？</summary><p>子どもの募集・組み合わせ・集合解散・保護者連絡は、主催者（PTA）が行います。運営メンバーの子どもの参加費は無料です。</p></details>
+  <details><summary>💰 売上はどうなる？</summary><p>ブースの運営費に充ててください（企業さまの収入になります）。売上より笑顔を大切にするイベントです。</p></details>
+  <details><summary>☔ 雨の日は？</summary><p>約5mmの雨が見込まれる場合は中止です。判断は3月21日23時までにメール等でお知らせします。中止の場合、出店料は返金できます（振込手数料のみご負担）。5月ごろ、次年度メンバー中心で仕切り直しの開催となる場合がありますが、日程・場所は未定で確約はできません。</p></details>
+  <details><summary>🍴 食べ物を扱う場合は？</summary><p>営業許可・届出等が必要です。事前打合せでご相談ください。</p></details>
+  <details><summary>🙅 取り消したいと言われたら？</summary><p>出店者のお取消しは2月22日までです。以降は返金できません。</p></details>
+  <details><summary>📷 写真は撮られる？</summary><p>撮影した写真は広報・記録に使用することがあります。</p></details>
 </section>
 
 </main>
@@ -346,6 +413,7 @@ footer{margin-top:32px;padding:20px 0 40px;background:#fff;border-top:1px solid 
 <footer>
   <div class="wrap">主催：交野市PTA協議会 × 各校PTA（単位PTA）／かたのこどもフェスタ運営事務局<br>この資料は会長のみなさま向けの内部用です。企業さまへは、印刷したチラシをお渡しください。</div>
 </footer>
+
 <a class="totop" href="#flow">▲ 流れに戻る</a>
 <script>
 // ページ内リンクは履歴を増やさず、その場でスクロール（戻るボタンで位置が飛ばないように）
