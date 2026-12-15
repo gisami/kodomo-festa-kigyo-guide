@@ -152,6 +152,17 @@ details p{margin:8px 0 2px;font-size:.98rem}
 .kw{display:inline-block;background:#fff;border:2px dashed var(--green);border-radius:10px;padding:0 10px;font-weight:700}
 .totop{position:fixed;right:12px;bottom:14px;z-index:20;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:.95rem}
 footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid var(--line);font-size:.85rem;color:var(--sub)}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:40;background:#fff;border-bottom:2px solid var(--line)}
+.tabs .wrap{display:flex;gap:8px;padding-top:8px;padding-bottom:8px}
+.tab{flex:1;border:2.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 4px;font:inherit;font-weight:700;font-size:.95rem;color:var(--sub);cursor:pointer}
+.tab.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.panel[hidden]{display:none}
+nav.tnav{top:58px}
+.hero.food h1{font-size:1.75rem}
+section[id],h3[id]{scroll-margin-top:112px}
+.hero.food{background:linear-gradient(135deg,#e2701a,#f2a03d)}
 </style>
 </head>
 <body>
@@ -163,6 +174,12 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   <span class="s" style="font-size:.78rem;color:var(--sub)">初回だけ名前を入力。ホーム画面に追加すると便利です。関係者以外には共有しないでください。</span>
 </div></div>
 
+<div class="tabs" role="tablist"><div class="wrap">
+  <button class="tab on" id="tabbtn-kigyo" role="tab" data-tab="kigyo">🏢 こども×企業ブース</button>
+  <button class="tab" id="tabbtn-food" role="tab" data-tab="food">🍽️ 飲食ブース</button>
+</div></div>
+
+<div class="panel" id="panel-kigyo">
 <header class="hero">
   <div class="wrap">
     <small>かたのこどもフェスタ ／ 単Ｐ会長のみなさまへ</small>
@@ -173,16 +190,15 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   </div>
 </header>
 
-<nav><div class="wrap">
+<nav class="tnav"><div class="wrap">
   <a href="#flow">🧭 流れ</a>
-  <a href="#proxy">🖊️ 代理入力</a>
   <a href="#docs">📄 見る資料</a>
   <a href="#mind">💛 心得</a>
   <a href="#talk">📞 声かけ・伝え方</a>
-  <a href="#kyosan">🎁 協賛</a>
   <a href="#faq">❓ Q&amp;A</a>
+  <a href="#proxy">🖊️ 代理入力</a>
+  <a href="#kyosan">🎁 協賛</a>
 </div></nav>
-
 <main class="wrap">
 
 <section id="about">
@@ -247,22 +263,6 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
     </ul>
   </div>
   <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>協賛だけその場で受け取るとき</b><span class="s">会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
-</section>
-
-<section id="proxy">
-  <div class="sh g"><div class="ic">🖊️</div><h2>代理入力（会長が代わりに入力）</h2></div>
-  <div class="key">こんなときに便利です<br>✅ 企業さまに<b>公式LINEの友だち登録をお願いしづらい</b><br>✅ <b>協賛だけ</b>、その場でサクッと受け取った</div>
-  <div class="card ok">
-    <div class="pstep"><div class="n">1</div><div><b>公式LINEのトークで</b> <span class="kw">代理入力</span> <b>と送る</b></div></div>
-    <div class="pstep"><div class="n">2</div><div><b>「代理入力フォーム」が届く</b>ので開く</div></div>
-    <div class="pstep"><div class="n">3</div><div><b>企業さまの情報を入力</b><br>
-      ・<b>種別</b>（飲食／こども×企業／ステージ／協力企業／協賛企業／その他）<br>
-      ・<b>会社名</b>・<b>所在地</b><br>
-      ・<b>協賛の内容</b>：金額は<b>選択式</b>（1・3・5・10万円）、その他は自由入力／領収書／支払方法<br>
-      ・<b>社名掲載の希望</b></div></div>
-    <div class="pstep"><div class="n">4</div><div><b>送信</b>。そのまま<b>何件でも続けて</b>入力できます</div></div>
-  </div>
-  <div class="card soft"><b>💡 ポイント</b><ul style="margin:6px 0 0"><li>社名を出したくない（匿名）ときは、会社名に<b>「匿名」</b>と入れます</li><li>協賛の金額・領収書・支払方法は、企業さまに確認しながら入力してください</li><li>フォームの項目の名前は、画面の表示に従ってください</li></ul></div>
 </section>
 
 <section id="docs">
@@ -407,9 +407,279 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/kakegoe_poster.jpg"><source src="assets/video/kakegoe.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
 </section>
 
+<section id="faq">
+  <div class="sh"><div class="ic">❓</div><h2>よくある質問</h2></div>
+  <details><summary>💴 ブースの費用は？</summary><p>1ブース10,000円（場所代3,000円＋協賛金7,000円）。区画は間口3m×奥行2mです。</p></details>
+  <details><summary>⛺ テントや机は？</summary><p>テントは主催者がすべて無償で用意します（ウエイトも主催者）。机・椅子はお持ちください。電源の供給はありません（必要ならポータブル電源など）。</p></details>
+  <details><summary>📝 企画案がまだなくても大丈夫？</summary><p>今はなくても大丈夫です。私たち（PTA）がバックアップしながら、子どもたちと一緒に考えます。まずは、仕事の紹介と、受け入れ可能な人数・日程・条件を教えてください。</p></details>
+  <details><summary>🧒 子どもはどう集まる？</summary><p>子どもの募集・組み合わせ・集合解散・保護者連絡は、主催者（PTA）が行います。運営メンバーの子どもの参加費は無料です。</p></details>
+  <details><summary>💰 売上はどうなる？</summary><p>ブースの運営費に充ててください（企業さまの収入になります）。売上より笑顔を大切にするイベントです。</p></details>
+  <details><summary>☔ 雨の日は？</summary><p>約5mmの雨が見込まれる場合は中止です。判断は3月21日23時までにメール等でお知らせします。中止の場合、出店料は返金できます（振込手数料のみご負担）。5月ごろ、次年度メンバー中心で仕切り直しの開催となる場合がありますが、日程・場所は未定で確約はできません。</p></details>
+  <details><summary>🍴 食べ物を扱う場合は？</summary><p>営業許可・届出等が必要です。事前打合せでご相談ください。</p></details>
+  <details><summary>🙅 取り消したいと言われたら？</summary><p>出店者のお取消しは2月22日までです。以降は返金できません。</p></details>
+  <details><summary>📷 写真は撮られる？</summary><p>撮影した写真は広報・記録に使用することがあります。</p></details>
+</section>
+
+</main>
+</div>
+
+<div class="panel" id="panel-food" hidden>
+<header class="hero food">
+  <div class="wrap">
+    <small>かたのこどもフェスタ ／ 単Ｐ会長のみなさまへ</small>
+    <h1>飲食ブース 声かけガイド</h1>
+    <p>地域の<b>飲食店・キッチンカー・団体</b>に声をかけて、<b>子どもたちやご家族がくつろげる飲食ブース</b>の仲間を探しましょう。</p>
+    <div class="chips"><span class="chip">📅 2027年3月22日（月・祝）</span><span class="chip">🍽️ 約20ブース</span><span class="chip">⏰ 申込は1/14まで</span></div>
+    <img class="ill" src="assets/img/ill-hero.jpg" alt="">
+  </div>
+</header>
+
+<nav class="tnav"><div class="wrap">
+  <a href="#f-flow">🧭 流れ</a>
+  <a href="#f-docs">📄 条件</a>
+  <a href="#f-mind">💛 心得</a>
+  <a href="#f-talk">📞 声かけ・伝え方</a>
+  <a href="#f-faq">❓ Q&amp;A</a>
+  <a href="#proxy">🖊️ 代理入力</a>
+  <a href="#kyosan">🎁 協賛</a>
+</div></nav>
+<main class="wrap">
+
+<section id="f-about">
+  <div class="sh"><div class="ic">🎯</div><h2>今回お願いしたいこと</h2></div>
+  <p class="lead">ご自身の周りの<b>飲食店・キッチンカー・団体</b>に、声をかけてください。</p>
+  <div class="key">子どもたちやご家族が<br>「食べて、座って、くつろげる」場所を<br>一緒につくってくれる仲間を探します。</div>
+  <div class="trio">
+    <div><span class="e">🍙</span>手に取りやすい<br>価格・量</div>
+    <div><span class="e">🧒</span>子どもメニュー<br>があると嬉しい</div>
+    <div><span class="e">🪙</span>100円単位で<br>お釣りを減らす</div>
+  </div>
+  <div class="card soft">
+    <h4>飲食ブースとは？</h4>
+    <ul>
+      <li>当日は <b>3月22日（月・祝）10:00〜16:00</b>（出店者の入場は8:30から）</li>
+      <li>会場は <b>いきいきランド交野（屋外）</b>。募集は<b>約20ブース</b></li>
+      <li><b>個人・店舗・企業・団体</b>どなたでも（必要な許可・届出は事前に確認）</li>
+      <li>テントは<b>主催者が無償</b>で用意。机・椅子・調理器具はお持ちいただきます</li>
+    </ul>
+  </div>
+</section>
+
+<section id="f-flow">
+  <div class="sh b"><div class="ic">🧭</div><h2>飲食ブース声かけの流れ</h2></div>
+  <p class="hint">カードをタップすると、くわしい説明へ移動します。</p>
+  <div class="steps">
+    <a class="step" href="#f-docs"><div class="lft"><div class="num">1</div><div class="ln"></div></div><div class="body"><span class="e">📄</span><b>出店の条件を知る</b><span>費用・許可・スケジュール（5分）</span></div></a>
+    <a class="step" href="#f-mind"><div class="lft"><div class="num">2</div><div class="ln"></div></div><div class="body"><span class="e">💛</span><b>心得を見る</b><span>電話の前に動画で（約2分）</span></div></a>
+    <a class="step" href="#f-target"><div class="lft"><div class="num">3</div><div class="ln"></div></div><div class="body"><span class="e">🎯</span><b>声をかける先を決める</b><span>よく行くお店・知り合いから</span></div></a>
+    <a class="step" href="#f-tel"><div class="lft"><div class="num">4</div><div class="ln"></div></div><div class="body"><span class="e">📞</span><b>アポ取りの電話</b><span>「10分ほど」お時間をお願い</span></div></a>
+    <a class="step" href="#f-visit"><div class="lft"><div class="num">5</div><div class="ln"></div></div><div class="body"><span class="e">🏢</span><b>訪問して、想いを伝える</b><span>まず想い、次に条件とお願い</span></div></a>
+  </div>
+
+  <div class="decide"><div class="hex">❓ 相手の反応は？</div><div class="arr">▼ ▼ ▼</div></div>
+  <div class="branches">
+    <a class="br ok" href="#f-ok"><span class="face">😊</span><div><div class="lab">◎ 出店したい</div><b>申込へ</b><span class="s">1/14までに公式LINEか簡易申込書で申込</span></div></a>
+    <a class="br mid" href="#f-mid"><span class="face">🤔</span><div><div class="lab">△ 迷っている</div><b>資料を渡して再連絡</b><span class="s">許可の不安は主催者が保健所に相談</span></div></a>
+    <a class="br ng" href="#kyosan"><span class="face">🙏</span><div><div class="lab">× 出店は難しい</div><b>協賛のお願いへ</b><span class="s">1／3／5／10万円・景品（2/20まで）</span></div></a>
+  </div>
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>登録をお願いしづらいとき・協賛だけその場で受け取るとき</b><span class="s">会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
+  <div class="endcard"><span class="e">🌸</span><div><b>どの場合も、最後は笑顔でお礼</b><span class="s">断られても大丈夫。無理に押さず、感謝を伝えて終わります。</span></div></div>
+
+  <h3 id="f-ok">😊 出店したいと言われたとき</h3>
+  <div class="card ok">
+    <div class="flowrow">
+      <div><span class="e">🗒️</span>メニュー・<br>調理方法を聞く</div>
+      <div><span class="e">📱</span>1/14までに<br>公式LINEで申込</div>
+      <div><span class="e">🏥</span>許可は主催者が<br>保健所に相談</div>
+    </div>
+    <p style="margin:6px 0 0;font-size:.95rem">申込はチラシのQRから公式LINE、または<b>簡易申込書をメール</b>（kodomofest.katano.pta@gmail.com）で。申込多数・メニューが重なる場合は主催者が調整します。</p>
+  </div>
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>その場で申込まで進めたいとき</b><span class="s">公式LINEの登録をお願いしづらければ、会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
+
+  <h3 id="f-mid">🤔 迷っているとき</h3>
+  <div class="card mid">
+    <ul style="margin:0">
+      <li>チラシを渡して、<b>数日後に一言</b>連絡してよいか聞く</li>
+      <li>営業許可・届出が心配なら、「<b>主催者が保健所に事前相談</b>して結果をお知らせします」と伝える</li>
+      <li>「出店が難しくても、<b>協賛・景品</b>での応援も大歓迎です」と伝える</li>
+    </ul>
+  </div>
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>協賛だけその場で受け取るとき</b><span class="s">会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
+</section>
+
+<section id="f-docs">
+  <div class="sh"><div class="ic">📄</div><h2>出店の条件（ここだけ確認！）</h2></div>
+  <p class="lead">相手に聞かれたら答えられるよう、ざっと目を通してください。</p>
+  <div class="card">
+    <h4>💴 費用と区画</h4>
+    <ul>
+      <li>出店料は <b>1ブース10,000円</b>（場所代3,000円＋協賛金7,000円）</li>
+      <li>区画は <b>間口3m×奥行2m</b>。支払方法は申込後にご案内</li>
+      <li><b>テントは主催者が無償</b>で用意（ウエイトも主催者）</li>
+      <li>机・椅子、電源・調理器具、消火器、食材・容器は<b>お持ちいただきます</b>（会場からの電源供給はありません）</li>
+      <li>お取消は <b>2月22日まで</b>。以降は返金できません</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>✅ 出店者さんにお願いしたい5つのこと</h4>
+    <ul>
+      <li><b>営業許可・届出の確認</b>（許可証の写しは2月10日まで。保健所への事前相談は主催者が行います）</li>
+      <li><b>現場・調理責任者を1名</b>決める</li>
+      <li><b>衛生管理</b>の徹底（手洗い・十分な加熱・温度管理、アレルゲンの掲示）</li>
+      <li>ガスコンロ・フライヤー・発電機は<b>申込時に申告</b>（消火器はご持参）</li>
+      <li>ごみ・残飯・廃油は<b>持ち帰り</b></li>
+    </ul>
+  </div>
+  <div class="card soft">
+    <h4>🧒 できれば、お願いしたいこと</h4>
+    <ul>
+      <li><b>子どもメニュー</b>：子どもが見て分かりやすく、選びやすいメニューを準備してもらえると嬉しいです</li>
+      <li><b>100円単位の価格</b>：お釣りが出にくく、行列も短くなります。工夫してもらえると嬉しいです</li>
+    </ul>
+    <p class="hint">※ どちらも<b>お願い</b>です。強制ではなく、無理のない範囲で大丈夫です。</p>
+  </div>
+  <div class="card">
+    <h4>📅 スケジュール</h4>
+    <ul>
+      <li><b>1月14日</b>：申込締切</li>
+      <li><b>2月10日</b>：営業許可証の写しを提出</li>
+      <li><b>2月22日</b>：お取消はここまで</li>
+      <li><b>3月21日 23時</b>までに、開催可否を連絡（約5mmの雨が見込まれる場合は中止）</li>
+      <li><b>3月22日</b>：当日（出店者の入場 8:30）</li>
+    </ul>
+  </div>
+  <p class="hint">※ チラシ・募集要項・申込書（PDF）は運営から受け取ってください。費用の内訳は募集要項（12/8版）のとおりです。</p>
+</section>
+
+<section id="f-mind">
+  <div class="sh"><div class="ic">💛</div><h2>心得</h2></div>
+  <p class="lead">電話をかける前に、この動画を見てください。</p>
+  <p class="vcap">🎬 心得動画（飲食ブース編・約2分）</p>
+  <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/food-shinnoe_poster.jpg"><source src="assets/video/food-shinnoe.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
+  <p class="vsub">音声あり</p>
+
+  <h3>📝 文字で確認</h3>
+  <div class="items">
+    <div class="item"><div class="ico">🗣️</div><div><b>自分の声で、想いをのせて</b><span class="s">動画に頼らず、ご自身の言葉で話すのがいちばん伝わります。</span></div></div>
+    <div class="item"><div class="ico">💌</div><div><b>「お願い」ではなく「お誘い」</b><span class="s">子どもたちやご家族がくつろげる場所を、一緒につくる仲間を探す気持ちで。</span></div></div>
+    <div class="item"><div class="ico">💡</div><div><b>最初に伝えるのは「想い」</b><span class="s">金額や条件より先に、「子どもたちが笑顔になれる場所をつくりたい」。</span></div></div>
+    <div class="item"><div class="ico">🧒</div><div><b>子どもメニューがあると嬉しい</b><span class="s">子どもが見て分かりやすく、選びやすいメニューを。できれば、のお願いです。</span></div></div>
+    <div class="item"><div class="ico">🪙</div><div><b>100円単位だとお釣りが出にくい</b><span class="s">価格を工夫してもらえると、行列も短く小銭の準備も楽に。これも、できれば、のお願いです。</span></div></div>
+    <div class="item"><div class="ico">🏥</div><div><b>許可の心配は、一緒に</b><span class="s">営業許可・届出は主催者が保健所に事前相談して、結果をお知らせします。</span></div></div>
+    <div class="item"><div class="ico">⏱️</div><div><b>時間は短く（10分ほど）</b><span class="s">相手の都合が最優先。仕込み・ランチなど忙しい時間は避けます。</span></div></div>
+    <div class="item"><div class="ico">🌸</div><div><b>断られても大丈夫</b><span class="s">話を聞いてもらえただけで、フェスタを知ってもらえました。感謝を伝え、協賛・景品をそっと案内。</span></div></div>
+  </div>
+  <div class="card soft"><b>言い方の約束</b><ul style="margin:6px 0 0"><li>対象は<b>小学生・中学生</b>です。</li><li>売上より<b>笑顔</b>。「儲かります」などの言い方はしません。</li></ul></div>
+</section>
+
+<section id="f-talk">
+  <div class="sh g"><div class="ic">📞</div><h2>声かけ先と伝え方</h2></div>
+
+  <h3 id="f-target">🎯 どこに声をかける？</h3>
+  <div class="key">迷ったら、<b>自分が顔を出せる・話しやすいところ</b>から。<br>よく行くお店が、いちばん話が進みます。</div>
+  <img class="ill-box" src="assets/img/ill-shops.jpg" alt="">
+  <p class="vcap" style="text-align:left">声をかけやすい順</p>
+  <div class="stairs">
+    <div class="stair"><span class="lv">まずここ</span><div><b>自分・家族のお店や会社</b></div><span class="e">🏠</span></div>
+    <div class="stair"><span class="lv">次に</span><div><b>保護者・知り合いのお店</b><span class="s">学校の保護者さんのお店・職場など</span></div><span class="e">👨‍👩‍👧</span></div>
+    <div class="stair"><span class="lv">その次</span><div><b>よく行く地元の飲食店</b><span class="s">カフェ・パン屋・お弁当屋・菓子店など</span></div><span class="e">🍞</span></div>
+    <div class="stair"><span class="lv">さらに</span><div><b>キッチンカー・団体</b><span class="s">キッチンカー、農家・直売所、地域の団体の模擬店</span></div><span class="e">🚚</span></div>
+  </div>
+
+  <h3>✅ こんなところがいい</h3>
+  <div class="card"><ul class="good" style="margin:0">
+    <li>✅ <b>子どもや家族連れが食べやすい</b>メニューがある（軽食・おやつ・ドリンクなど）</li>
+    <li>✅ <b>手に取りやすい価格・量</b>で出せる</li>
+    <li>✅ 屋外のブースで<b>調理・販売に慣れている</b>（キッチンカー・イベント出店の経験）</li>
+    <li>✅ <b>地域に根ざした</b>お店（交野市内・近隣）</li>
+    <li>✅ <b>代表や店長に直接</b>話せる（その場で決められる）</li>
+    <li>✅ 出店は難しくても<b>協賛・景品なら応援</b>してくれそう</li>
+  </ul></div>
+
+  <h3>🍽️ こんなお店の例</h3>
+  <div class="gridchips">
+    <div class="gc"><span class="e">🍞</span><div><b>パン屋</b><span class="s">焼きたてパン</span></div></div>
+    <div class="gc"><span class="e">☕</span><div><b>カフェ</b><span class="s">ドリンク・おやつ</span></div></div>
+    <div class="gc"><span class="e">🍰</span><div><b>菓子店</b><span class="s">焼き菓子・ケーキ</span></div></div>
+    <div class="gc"><span class="e">🍱</span><div><b>弁当・惣菜</b><span class="s">軽食セット</span></div></div>
+    <div class="gc"><span class="e">🍜</span><div><b>飲食店</b><span class="s">子ども向けミニメニュー</span></div></div>
+    <div class="gc"><span class="e">🚚</span><div><b>キッチンカー</b><span class="s">屋外に慣れている</span></div></div>
+    <div class="gc"><span class="e">🥕</span><div><b>農家・直売所</b><span class="s">野菜・果物</span></div></div>
+    <div class="gc"><span class="e">🍧</span><div><b>かき氷・アイス</b><span class="s">夏でなくても人気</span></div></div>
+    <div class="gc"><span class="e">🏛️</span><div><b>地域の団体</b><span class="s">模擬店・福祉施設の販売</span></div></div>
+  </div>
+
+  <h3>💡 声かけのコツ</h3>
+  <div class="card"><ul style="margin:0">
+    <li>飲食店は<b>仕込み・ランチ・夕方の忙しい時間を避ける</b>（電話で都合を聞く）</li>
+    <li><b>代表・店長</b>に話せる日時を聞く（アポを取って訪問）</li>
+    <li>まず<b>想い</b>、そのあと<b>条件（費用・テント無償）</b>、最後に<b>子どもメニュー・100円単位のお願い</b></li>
+    <li>お断りされても、<b>協賛・景品</b>の応援を案内して笑顔で終わる</li>
+  </ul></div>
+
+  <h3 id="f-tel">📞 アポ取りの電話</h3>
+  <p class="vcap">🎬 伝え方のイメージ動画（飲食ブース編・約2分40秒）</p>
+  <div class="vid"><video controls playsinline preload="metadata" poster="assets/img/food-tsutaekata_poster.jpg"><source src="assets/video/food-tsutaekata.mp4" type="video/mp4">お使いの端末では動画を再生できません。</video></div>
+  <p class="vsub">電話 → 訪問 → 迷われたとき → 協賛へ ／ 音声あり（セリフは例です）</p>
+
+  <p class="vcap" style="text-align:left">電話のセリフ例</p>
+  <div class="chat">
+    <div class="msg"><div class="av">🙋</div><div><span class="nm">PTA会長</span><div class="bub">お忙しいところ失礼します。交野市の<b>○○小学校PTA会長の○○</b>です。<br>3月22日に、<b>子どもたちが主役のおまつり「かたのこどもフェスタ」</b>を開きます。<br>子どもたちやご家族が食べてくつろげる<b>飲食ブース</b>に、出店してくださるお店を探しています。<br><b>10分ほど</b>、お話しにうかがってもよろしいでしょうか。</div></div></div>
+    <div class="msg co"><div class="av">🧑‍🍳</div><div><span class="nm" style="text-align:right">お店の方</span><div class="bub">10分なら大丈夫ですよ。仕込みの前なら。</div></div></div>
+  </div>
+  <p class="hint">※ セリフは例です。ご自分の言葉に言いかえて大丈夫です。</p>
+
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>「LINE登録はちょっと…」と言われたら</b><span class="s">会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
+
+  <h3 id="f-visit">🏢 訪問での伝え方（3ステップ）</h3>
+  <div class="tl">
+    <div class="tlc"><div class="n">1</div><div><b>企画に込めた「想い」</b><span class="s">「子どもたちが自分で考えて挑戦する日。みんなが笑顔になれる場所を、地域のお店と一緒につくりたい」</span></div></div>
+    <div class="tlc"><div class="n">2</div><div><b>条件とお願い</b><span class="s">・出店料1万円（場所代3,000円＋協賛金7,000円）、テントは主催者が無償<br>・できれば<b>子どもメニュー</b>と<b>100円単位の価格</b>を考えてもらえると嬉しい（無理のない範囲で）<br>・営業許可は主催者が保健所に相談します</span></div></div>
+    <div class="tlc"><div class="n">3</div><div><b>出店したいと言われたら</b><span class="s">「ありがとうございます！」とチラシを渡し、<b>1/14まで</b>に公式LINEか簡易申込書で申込</span></div></div>
+  </div>
+  <img class="ill-box" src="assets/img/ill-talk.jpg" alt="">
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>その場で協賛・申込をいただいたとき</b><span class="s">訪問先で聞いた内容は、会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
+
+  <div class="card mid" style="margin-top:22px"><b>🗣️ いちばん大切なのは「自分の声」</b><br>できるだけ<b>ご自身の言葉で、想いをのせて</b>話してください。動画は、話の補助としてお見せできるものです。</div>
+</section>
+
+<section id="f-faq">
+  <div class="sh"><div class="ic">❓</div><h2>よくある質問（飲食ブース）</h2></div>
+  <details><summary>💴 出店料は？</summary><p>1ブース10,000円（場所代3,000円＋協賛金7,000円）です。区画は間口3m×奥行2m。お支払い方法は申込後にご案内します。</p></details>
+  <details><summary>⛺ テントや机は？</summary><p>テントは主催者がすべて無償で用意します（ウエイトも主催者）。机・椅子、調理器具、消火器、食材・容器はお持ちください。会場からの電源供給はありません。</p></details>
+  <details><summary>🏥 営業許可はどうする？</summary><p>販売内容によって必要な許可・届出が異なります。主催者が四條畷保健所へ事前に相談して、結果をお知らせします。許可証の写しは2月10日までにご提出いただきます。</p></details>
+  <details><summary>🔥 ガスや発電機を使いたい</summary><p>ガスコンロ・フライヤー・発電機などは申込時に申告してください。器具に合った消火器はご持参ください。消防署への届出は主催者がまとめて行います。</p></details>
+  <details><summary>🧒 子どもメニュー・100円単位は必須？</summary><p>必須ではありません。子どもが選びやすいメニュー、お釣りが出にくい100円単位の価格を、できれば考えてもらえると嬉しい、というお願いです。無理のない範囲で大丈夫です。</p></details>
+  <details><summary>☔ 雨の日は？</summary><p>約5mmの雨が見込まれる場合は中止です。判断は3月21日23時までにメール等でお知らせします。中止の場合、出店料は返金できます（振込手数料のみご負担。準備費用は返金できません）。5月ごろ、次年度メンバー中心で仕切り直しを計画中です（日程・場所は未定で、確約はできません）。</p></details>
+  <details><summary>🙅 取り消したいと言われたら？</summary><p>お取消は2月22日までです。以降は返金できません。</p></details>
+  <details><summary>🙌 申込が多い・メニューが重なったら？</summary><p>主催者が調整します。</p></details>
+  <details><summary>📷 写真は撮られる？</summary><p>撮影した写真は広報・記録に使用することがあります。</p></details>
+</section>
+
+</main>
+</div>
+
+<main class="wrap">
+
+<section id="proxy">
+  <div class="sh g"><div class="ic">🖊️</div><h2>代理入力（会長が代わりに入力）</h2></div>
+  <div class="key">こんなときに便利です<br>✅ 企業さまに<b>公式LINEの友だち登録をお願いしづらい</b><br>✅ <b>協賛だけ</b>、その場でサクッと受け取った</div>
+  <div class="card ok">
+    <div class="pstep"><div class="n">1</div><div><b>公式LINEのトークで</b> <span class="kw">代理入力</span> <b>と送る</b></div></div>
+    <div class="pstep"><div class="n">2</div><div><b>「代理入力フォーム」が届く</b>ので開く</div></div>
+    <div class="pstep"><div class="n">3</div><div><b>企業さまの情報を入力</b><br>
+      ・<b>種別</b>（飲食／こども×企業／ステージ／協力企業／協賛企業／その他）<br>
+      ・<b>会社名</b>・<b>所在地</b><br>
+      ・<b>協賛の内容</b>：金額は<b>選択式</b>（1・3・5・10万円）、その他は自由入力／領収書／支払方法<br>
+      ・<b>社名掲載の希望</b></div></div>
+    <div class="pstep"><div class="n">4</div><div><b>送信</b>。そのまま<b>何件でも続けて</b>入力できます</div></div>
+  </div>
+  <div class="card soft"><b>💡 ポイント</b><ul style="margin:6px 0 0"><li>社名を出したくない（匿名）ときは、会社名に<b>「匿名」</b>と入れます</li><li>協賛の金額・領収書・支払方法は、企業さまに確認しながら入力してください</li><li>フォームの項目の名前は、画面の表示に従ってください</li></ul></div>
+</section>
+
 <section id="kyosan">
   <div class="sh r"><div class="ic">🎁</div><h2>ダメだった時は「協賛」へ</h2></div>
-  <div class="key">ブースは難しくても、「応援したい」という企業さまには<br><b>協賛・景品</b>をご案内ください。<br><span class="dlabel">締切 2027年2月20日（土）</span><br><span style="font-size:.9rem;font-weight:400">協賛・景品とも</span></div>
+  <div class="key">ブース（出店）は難しくても、「応援したい」という企業さまには<br><b>協賛・景品</b>をご案内ください。<br><span class="dlabel">締切 2027年2月20日（土）</span><br><span style="font-size:.9rem;font-weight:400">協賛・景品とも</span></div>
 
   <p class="vcap">📱 企業さまに見せられる協賛のお願い動画（約1分40秒）</p>
   <p class="vsub">まずはご自身の声でご案内。補助として、スマホでお見せできます ／ 音声あり</p>
@@ -458,26 +728,13 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
   </div>
 </section>
 
-<section id="faq">
-  <div class="sh"><div class="ic">❓</div><h2>よくある質問</h2></div>
-  <details><summary>💴 ブースの費用は？</summary><p>1ブース10,000円（場所代3,000円＋協賛金7,000円）。区画は間口3m×奥行2mです。</p></details>
-  <details><summary>⛺ テントや机は？</summary><p>テントは主催者がすべて無償で用意します（ウエイトも主催者）。机・椅子はお持ちください。電源の供給はありません（必要ならポータブル電源など）。</p></details>
-  <details><summary>📝 企画案がまだなくても大丈夫？</summary><p>今はなくても大丈夫です。私たち（PTA）がバックアップしながら、子どもたちと一緒に考えます。まずは、仕事の紹介と、受け入れ可能な人数・日程・条件を教えてください。</p></details>
-  <details><summary>🧒 子どもはどう集まる？</summary><p>子どもの募集・組み合わせ・集合解散・保護者連絡は、主催者（PTA）が行います。運営メンバーの子どもの参加費は無料です。</p></details>
-  <details><summary>💰 売上はどうなる？</summary><p>ブースの運営費に充ててください（企業さまの収入になります）。売上より笑顔を大切にするイベントです。</p></details>
-  <details><summary>☔ 雨の日は？</summary><p>約5mmの雨が見込まれる場合は中止です。判断は3月21日23時までにメール等でお知らせします。中止の場合、出店料は返金できます（振込手数料のみご負担）。5月ごろ、次年度メンバー中心で仕切り直しの開催となる場合がありますが、日程・場所は未定で確約はできません。</p></details>
-  <details><summary>🍴 食べ物を扱う場合は？</summary><p>営業許可・届出等が必要です。事前打合せでご相談ください。</p></details>
-  <details><summary>🙅 取り消したいと言われたら？</summary><p>出店者のお取消しは2月22日までです。以降は返金できません。</p></details>
-  <details><summary>📷 写真は撮られる？</summary><p>撮影した写真は広報・記録に使用することがあります。</p></details>
-</section>
-
 </main>
 
 <footer>
   <div class="wrap">主催：交野市PTA協議会 × 各校PTA（単位PTA）／かたのこどもフェスタ運営事務局<br>この資料は会長のみなさま向けの内部用です。企業さまへは、印刷したチラシをお渡しください。</div>
 </footer>
 
-<a class="totop" href="#flow">▲ 流れに戻る</a>
+<a class="totop" id="totop" href="#flow">▲ 流れに戻る</a>
 <script>
 // ページ内リンクは履歴を増やさず、その場でスクロール（戻るボタンで位置が飛ばないように）
 document.querySelectorAll('a[href^="#"]').forEach(function(a){
@@ -494,6 +751,25 @@ document.querySelectorAll('a[href]').forEach(function(a){
 // 動画は1本再生したら他を止める
 var vs=document.querySelectorAll('video');
 vs.forEach(function(v){v.addEventListener('play',function(){vs.forEach(function(o){if(o!==v)o.pause();});});});
+
+// タブ切り替え（こども×企業ブース／飲食ブース）
+function showTab(t,scroll){
+  ['kigyo','food'].forEach(function(k){
+    document.getElementById('panel-'+k).hidden=(k!==t);
+    var b=document.getElementById('tabbtn-'+k);b.classList.toggle('on',k===t);b.setAttribute('aria-selected',k===t);
+  });
+  document.getElementById('totop').setAttribute('href',t==='food'?'#f-flow':'#flow');
+  try{sessionStorage.setItem('kf_tab',t);}catch(e){}
+  if(scroll){var h=document.querySelector('.tabs');window.scrollTo({top:h.offsetTop,behavior:'smooth'});}
+}
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){showTab(b.getAttribute('data-tab'),true);});});
+(function(){
+  var t='kigyo';
+  try{t=sessionStorage.getItem('kf_tab')||'kigyo';}catch(e){}
+  if(location.hash==='#food'||/[?&]tab=food/.test(location.search))t='food';
+  if(location.hash==='#kigyo'||/[?&]tab=kigyo/.test(location.search))t='kigyo';
+  showTab(t,false);
+})();
 </script>
 </body>
 </html>
