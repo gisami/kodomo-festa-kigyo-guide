@@ -142,6 +142,14 @@ details p{margin:8px 0 2px;font-size:.98rem}
 .appbar b{display:block;font-size:1.05rem;line-height:1.4}
 .appbar span.s{font-size:.85rem;color:var(--sub);display:block;line-height:1.5}
 .appbtn{display:block;text-align:center;text-decoration:none;background:var(--orange);color:#fff;font-weight:700;font-size:1.1rem;border-radius:14px;padding:13px;margin:10px 0 2px;box-shadow:0 3px 0 #c8630d}
+.proxy{background:#eef7ee;border:2.5px solid var(--green);border-radius:18px;padding:14px;margin:12px 0}
+.proxy.small{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
+.proxy .em{font-size:2.2rem;flex:none}
+.proxy.small>div>b{display:block;line-height:1.5}
+.proxy span.s{font-size:.9rem;color:var(--sub);display:block;line-height:1.5}
+.pstep{display:flex;gap:10px;align-items:flex-start;margin:10px 0}
+.pstep .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.kw{display:inline-block;background:#fff;border:2px dashed var(--green);border-radius:10px;padding:0 10px;font-weight:700}
 .totop{position:fixed;right:12px;bottom:14px;z-index:20;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:.95rem}
 footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid var(--line);font-size:.85rem;color:var(--sub)}
 </style>
@@ -151,6 +159,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
 <div class="appbar"><div class="wrap">
   <div class="row"><span class="em">📅</span><div><b>訪問予定・共有アプリ</b><span class="s">協賛／こども×企業ブースの訪問先と予定。「一緒に行く」や結果メモを入力できます。</span></div></div>
   <a class="appbtn" href="https://gisami.github.io/pta-follow-7k2m9x/">📅 訪問予定アプリを開く</a>
+  <span class="s" style="font-size:.85rem;margin-top:4px">🖊️ 登録をお願いしづらいとき・協賛をその場で受け取るときは <a href="#proxy" style="color:var(--green);font-weight:700">代理入力のやり方</a></span>
   <span class="s" style="font-size:.78rem;color:var(--sub)">初回だけ名前を入力。ホーム画面に追加すると便利です。関係者以外には共有しないでください。</span>
 </div></div>
 
@@ -166,6 +175,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
 
 <nav><div class="wrap">
   <a href="#flow">🧭 流れ</a>
+  <a href="#proxy">🖊️ 代理入力</a>
   <a href="#docs">📄 見る資料</a>
   <a href="#mind">💛 心得</a>
   <a href="#talk">📞 声かけ・伝え方</a>
@@ -214,6 +224,7 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
     <a class="br mid" href="#mid"><span class="face">🤔</span><div><div class="lab">△ 迷っている</div><b>資料を渡して再連絡</b><span class="s">チラシを置いて、数日後に一言</span></div></a>
     <a class="br ng" href="#kyosan"><span class="face">🙏</span><div><div class="lab">× ブースは難しい</div><b>協賛のお願いへ</b><span class="s">1／3／5／10万円・景品（2/20まで）</span></div></a>
   </div>
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>登録をお願いしづらいとき・協賛だけその場で受け取るとき</b><span class="s">会長が<b>「代理入力」</b>で代わりに入力できます（タップで手順へ）</span></div></a>
   <div class="endcard"><span class="e">🌸</span><div><b>どの場合も、最後は笑顔でお礼</b><span class="s">断られても大丈夫。無理に押さず、感謝を伝えて終わります。</span></div></div>
 
   <h3 id="ok">😊 共感してもらえたとき</h3>
@@ -234,6 +245,22 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
       <li>「ブースが難しくても、<b>協賛・景品</b>での応援も大歓迎です」と伝える</li>
     </ul>
   </div>
+</section>
+
+<section id="proxy">
+  <div class="sh g"><div class="ic">🖊️</div><h2>代理入力（会長が代わりに入力）</h2></div>
+  <div class="key">こんなときに便利です<br>✅ 企業さまに<b>公式LINEの友だち登録をお願いしづらい</b><br>✅ <b>協賛だけ</b>、その場でサクッと受け取った</div>
+  <div class="card ok">
+    <div class="pstep"><div class="n">1</div><div><b>公式LINEのトークで</b> <span class="kw">代理入力</span> <b>と送る</b></div></div>
+    <div class="pstep"><div class="n">2</div><div><b>「代理入力フォーム」が届く</b>ので開く</div></div>
+    <div class="pstep"><div class="n">3</div><div><b>企業さまの情報を入力</b><br>
+      ・<b>種別</b>（飲食／こども×企業／ステージ／協力企業／協賛企業／その他）<br>
+      ・<b>会社名</b>・<b>所在地</b><br>
+      ・<b>協賛の内容</b>：金額は<b>選択式</b>（1・3・5・10万円）、その他は自由入力／領収書／支払方法<br>
+      ・<b>社名掲載の希望</b></div></div>
+    <div class="pstep"><div class="n">4</div><div><b>送信</b>。そのまま<b>何件でも続けて</b>入力できます</div></div>
+  </div>
+  <div class="card soft"><b>💡 ポイント</b><ul style="margin:6px 0 0"><li>社名を出したくない（匿名）ときは、会社名に<b>「匿名」</b>と入れます</li><li>協賛の金額・領収書・支払方法は、企業さまに確認しながら入力してください</li><li>フォームの項目の名前は、画面の表示に従ってください</li></ul></div>
 </section>
 
 <section id="docs">
@@ -406,6 +433,8 @@ footer{margin-top:34px;padding:20px 0 70px;background:#fff;border-top:1px solid 
     <div class="item"><div class="ico">📣</div><div><b>社名を知ってもらえる機会</b><span class="s">全小中学生の家庭にチラシ3回配布、自治会回覧・掲示板でも周知。来場は約5,000人の見込み（未確定）。</span></div></div>
     <div class="item"><div class="ico">🏗️</div><div><b>協賛は、会場づくりに使います</b><span class="s">会場設営・備品など、子どもたちの挑戦の場づくりに。</span></div></div>
   </div>
+
+  <a class="proxy small" href="#proxy"><span class="em">🖊️</span><div><b>その場で受け取るなら「代理入力」</b><span class="s">協賛だけのときは、会長が代わりに入力できます（タップで手順へ）</span></div></a>
 
   <h3>📮 申込み・お振込み</h3>
   <div class="flowrow">
